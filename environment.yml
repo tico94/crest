@@ -1,0 +1,24 @@
+# Default setup of crest (GTSAM 4.3.0). conda-forge only.
+# The locked environments are env/explicit-osx-arm64.txt and env/explicit-linux-64.txt;
+# this file only serves to regenerate them.
+name: crest
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - gtsam=4.3.0
+  - cmake
+  - ninja
+  - cxx-compiler
+  - eigen
+  - tbb-devel
+  - libboost-devel
+  - numpy
+  - scipy
+  - matplotlib
+  - pyyaml
+  - pydantic
+  - setuptools               # build backend of `pip install -e python` (no build isolation)
+  - pillow
+  - pytest

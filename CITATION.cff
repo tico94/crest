@@ -1,0 +1,102 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the reference publication (preferred-citation) and, as applicable, the references listed below."
+title: "crest: continuum-robot state estimation with Magnus-expansion factor graphs"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/tico94/crest"
+authors:
+  - family-names: Ticozzi
+    given-names: Lorenzo
+abstract: >-
+  State estimation of continuum robots from sparse, noisy position, pose, and strain measurements:
+  factor graphs with Magnus-expansion priors on Geometric Variable Strain coefficients, and
+  Gaussian-process regression on SE(3) as baseline.
+keywords:
+  - continuum robots
+  - state estimation
+  - factor graphs
+  - Magnus expansion
+  - geometric variable strain
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ticozzi
+      given-names: Lorenzo
+    - family-names: Dash
+      given-names: Sabyasachi
+    - family-names: Liu
+      given-names: Yangkun
+    - family-names: Vela
+      given-names: Patricio A.
+    - family-names: Tsiotras
+      given-names: Panagiotis
+  title: "Factor Graph-Based Continuum Robot State Estimation with Magnus Expansion Priors"
+  year: 2026
+  notes: "Accepted for publication in IEEE Robotics and Automation Letters."
+  identifiers:
+    - type: other
+      value: "arXiv:2604.15619"
+  url: "https://arxiv.org/abs/2604.15619"
+references:
+  - type: article
+    authors:
+      - family-names: Lilge
+        given-names: Sven
+      - family-names: Barfoot
+        given-names: Timothy D.
+      - family-names: Burgner-Kahrs
+        given-names: Jessica
+    title: "Continuum robot state estimation using Gaussian process regression on SE(3)"
+    journal: "The International Journal of Robotics Research"
+    volume: 41
+    issue: "13-14"
+    start: 1099
+    end: 1120
+    year: 2022
+    doi: 10.1177/02783649221128843
+  - type: article
+    authors:
+      - family-names: Mathew
+        given-names: A. T.
+      - family-names: Feliu-Talegon
+        given-names: D.
+      - family-names: Alkayas
+        given-names: A. Y.
+      - family-names: Boyer
+        given-names: F.
+      - family-names: Renda
+        given-names: F.
+    title: "Reduced order modeling of hybrid soft-rigid robots using global, local, and state-dependent strain parameterization"
+    journal: "The International Journal of Robotics Research"
+    volume: 44
+    issue: "1"
+    start: 129
+    end: 154
+    year: 2025
+    doi: 10.1177/02783649241262333
+  - type: article
+    authors:
+      - family-names: Rao
+        given-names: P.
+      - family-names: Peyron
+        given-names: Q.
+      - family-names: Lilge
+        given-names: Sven
+      - family-names: Burgner-Kahrs
+        given-names: Jessica
+    title: "How to model tendon-driven continuum robots and benchmark modelling performance"
+    journal: "Frontiers in Robotics and AI"
+    volume: 7
+    year: 2021
+    doi: 10.3389/frobt.2020.630245
+  - type: software
+    authors:
+      - family-names: Dellaert
+        given-names: Frank
+      - name: "GTSAM Contributors"
+    title: "GTSAM 4.3.0"
+    year: 2026
+    doi: 10.5281/zenodo.22866773
+    repository-code: "https://github.com/borglab/gtsam"

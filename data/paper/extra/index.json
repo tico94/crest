@@ -1,0 +1,87 @@
+{
+ "tool": "crest_synthesize",
+ "build_info": "setup: default\ngtsam: 4.3.0\ncompiler: GNU 15.3.0\nstdlib: libstdc++ 20260612\n",
+ "paper_position_order_of_this_build": "zyx",
+ "rng_mode": "paper",
+ "sets": {
+  "E1_parallel": {
+   "file": "E1_parallel.json",
+   "sha256": "cbbd461825b99724c4a82965fc4fd1f83ae7bf7558a89c2d558551e84aca131d",
+   "entries": [
+    "exp-E1-parallel-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E1_parallel",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E2_parallel": {
+   "file": "E2_parallel.json",
+   "sha256": "671e130c22192c626305422d4949fd2f6b9fc0d789143cbf595193d3c0cbdb93",
+   "entries": [
+    "exp-E2-parallel-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E2_parallel",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      16,
+      17,
+      18,
+      19,
+      20
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  }
+ },
+ "note": "Experimental entries beyond the publication (parallel-routing runs); the sets carry no injected noise, so their values do not depend on the build that wrote them."
+}

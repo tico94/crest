@@ -1,0 +1,6593 @@
+{
+ "schema": "crest/reference/v1",
+ "setup": "published",
+ "gtsam_version": "4.3a0",
+ "machine": {
+  "os": "macos",
+  "arch": "arm64",
+  "cpu": "Apple M4 Pro",
+  "GLIBC_TUNABLES": null
+ },
+ "entries": [
+  {
+   "id": "sim-S1-B",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     2.26,
+     0.87
+    ],
+    "Max Pos Error": [
+     6.99
+    ],
+    "Avg Rot Error": [
+     4.0,
+     2.18
+    ],
+    "Max Rot Error": [
+     14.56
+    ],
+    "Avg Tip Pos Error": [
+     1.87,
+     0.7,
+     0.47,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.49,
+     0.87
+    ],
+    "Avg Total Time": [
+     1.16,
+     0.64
+    ],
+    "Avg Estimation Time": [
+     0.98,
+     0.6
+    ],
+    "Avg Query Time": [
+     0.18,
+     0.06
+    ],
+    "Avg Iterations": [
+     3.88,
+     0.37
+    ]
+   },
+   "estimate": {
+    "sha256": "cb50199b56dfdb3f8bd7783aa398b76ced412d0ce02f4a939b134d5a522288b7",
+    "sha256_without_run_ids": "24cf845f83593cd41c6409cfd6a4737d6eeb3ec6c5c1049070bde5f4d825eb26",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S1-M1",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     2.12,
+     0.82
+    ],
+    "Max Pos Error": [
+     6.92
+    ],
+    "Avg Rot Error": [
+     3.65,
+     1.86
+    ],
+    "Max Rot Error": [
+     14.39
+    ],
+    "Avg Tip Pos Error": [
+     1.87,
+     0.7,
+     0.47,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.52,
+     0.88
+    ],
+    "Avg Total Time": [
+     1.03,
+     0.38
+    ],
+    "Avg Estimation Time": [
+     0.92,
+     0.36
+    ],
+    "Avg Query Time": [
+     0.12,
+     0.02
+    ],
+    "Avg Iterations": [
+     6.37,
+     0.52
+    ]
+   },
+   "estimate": {
+    "sha256": "c119b871838f2f932ff43c5b13887a17202594b07e1151f0189136b9aa2bf5bb",
+    "sha256_without_run_ids": "b34a1c2584a799b3d0dbd45bdb3d885950779351ee03be42a54d9211e075a77c",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S1-M2",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.49,
+     0.39
+    ],
+    "Max Pos Error": [
+     4.67
+    ],
+    "Avg Rot Error": [
+     1.69,
+     0.52
+    ],
+    "Max Rot Error": [
+     7.71
+    ],
+    "Avg Tip Pos Error": [
+     1.87,
+     0.7,
+     0.47,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.52,
+     0.88
+    ],
+    "Avg Total Time": [
+     1.28,
+     0.37
+    ],
+    "Avg Estimation Time": [
+     1.24,
+     0.37
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.78,
+     0.49
+    ]
+   },
+   "estimate": {
+    "sha256": "3d9e5be07b3f1e2d67fcac6171f24067f289988a4eb2dea98890847195c73816",
+    "sha256_without_run_ids": "eed661323562d39644e4123afccdad2a6aedd2a47f4cc622cef2cd6f3dac7330",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S1-M3",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     2.92,
+     1.73
+    ],
+    "Max Pos Error": [
+     19.85
+    ],
+    "Avg Rot Error": [
+     4.08,
+     4.03
+    ],
+    "Max Rot Error": [
+     41.49
+    ],
+    "Avg Tip Pos Error": [
+     1.84,
+     0.7,
+     0.46,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.49,
+     0.87
+    ],
+    "Avg Total Time": [
+     6.47,
+     9.3
+    ],
+    "Avg Estimation Time": [
+     6.38,
+     9.31
+    ],
+    "Avg Query Time": [
+     0.09,
+     0.01
+    ],
+    "Avg Iterations": [
+     29.8,
+     40.53
+    ]
+   },
+   "estimate": {
+    "sha256": "3b261b33ce13d4b9533ec895e226226d0e21e206ab9c955608879309ba277b29",
+    "sha256_without_run_ids": "b9b4589d149fe40da5ea2c3522422c0852a478680f539cfc69a0672ca40d9615",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S1-Legendre",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.36,
+     0.35
+    ],
+    "Max Pos Error": [
+     3.54
+    ],
+    "Avg Rot Error": [
+     1.52,
+     0.59
+    ],
+    "Max Rot Error": [
+     5.98
+    ],
+    "Avg Tip Pos Error": [
+     1.87,
+     0.7,
+     0.47,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.52,
+     0.88
+    ],
+    "Avg Total Time": [
+     1.09,
+     0.4
+    ],
+    "Avg Estimation Time": [
+     1.05,
+     0.4
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.75,
+     1.04
+    ]
+   },
+   "estimate": {
+    "sha256": "1cb381df7276838fa27739249e90e16209b85b41fd90488af7f65e88eecce0ac",
+    "sha256_without_run_ids": "b40472bf09611498e947641e1caad9649e8ad3cdcce9ba5a34e5899ab9bd8193",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S1-FEMQuadratic",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.63,
+     0.41
+    ],
+    "Max Pos Error": [
+     4.76
+    ],
+    "Avg Rot Error": [
+     2.08,
+     0.73
+    ],
+    "Max Rot Error": [
+     6.88
+    ],
+    "Avg Tip Pos Error": [
+     1.87,
+     0.7,
+     0.47,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.52,
+     0.88
+    ],
+    "Avg Total Time": [
+     1.18,
+     0.4
+    ],
+    "Avg Estimation Time": [
+     1.14,
+     0.39
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.42,
+     0.61
+    ]
+   },
+   "estimate": {
+    "sha256": "495e6b5de54da3d0a8b7111aeae5d88a02ecef592a4a3413cccb0d908dfaca6e",
+    "sha256_without_run_ids": "bab64ffbc8a0533bf66dc5ff00691afabfcdf49e0f3f6c064c8d3d06b10e7860",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S1-FEMCubic",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.63,
+     0.41
+    ],
+    "Max Pos Error": [
+     5.2
+    ],
+    "Avg Rot Error": [
+     2.1,
+     0.74
+    ],
+    "Max Rot Error": [
+     8.96
+    ],
+    "Avg Tip Pos Error": [
+     1.87,
+     0.7,
+     0.47,
+     0.18
+    ],
+    "Max Tip Pos Error": [
+     3.52,
+     0.88
+    ],
+    "Avg Total Time": [
+     1.21,
+     0.33
+    ],
+    "Avg Estimation Time": [
+     1.16,
+     0.32
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.47,
+     0.64
+    ]
+   },
+   "estimate": {
+    "sha256": "b4adeb20d442ac15bd47dfea382f16cf5b20e53a5b596cdad376608b1ddbbd3d",
+    "sha256_without_run_ids": "4a03e6892d891c4f3845dd7ce481231d5147c3e51abd4defcbe35b737ff892e8",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-B",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     6.34,
+     2.63
+    ],
+    "Max Pos Error": [
+     29.67
+    ],
+    "Avg Rot Error": [
+     3.67,
+     1.4
+    ],
+    "Max Rot Error": [
+     11.51
+    ],
+    "Avg Tip Pos Error": [
+     1.78,
+     0.75,
+     0.44,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.8,
+     0.95
+    ],
+    "Avg Total Time": [
+     1.14,
+     0.66
+    ],
+    "Avg Estimation Time": [
+     0.99,
+     0.65
+    ],
+    "Avg Query Time": [
+     0.15,
+     0.03
+    ],
+    "Avg Iterations": [
+     4.1,
+     0.3
+    ]
+   },
+   "estimate": {
+    "sha256": "82811431b32341aa364d45190ae1f70a022f08bb46b52bae385369289cf28112",
+    "sha256_without_run_ids": "686f2874e587cb7d8effebc61b8219122f86d5cb4405a5ce56c836ed870fe6b4",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-M1",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     13.07,
+     8.28
+    ],
+    "Max Pos Error": [
+     65.75
+    ],
+    "Avg Rot Error": [
+     22.71,
+     19.31
+    ],
+    "Max Rot Error": [
+     123.11
+    ],
+    "Avg Tip Pos Error": [
+     1.77,
+     0.75,
+     0.44,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.83,
+     0.96
+    ],
+    "Avg Total Time": [
+     3.29,
+     3.35
+    ],
+    "Avg Estimation Time": [
+     3.18,
+     3.35
+    ],
+    "Avg Query Time": [
+     0.11,
+     0.01
+    ],
+    "Avg Iterations": [
+     18.03,
+     16.47
+    ]
+   },
+   "estimate": {
+    "sha256": "f356c8f178e8f3b8a8d0080e7a0700853b157cc35bc1b14d2db6fac274f35e98",
+    "sha256_without_run_ids": "b0f700bb91a93500384b1b8a2782760e286c0c3548269a629de5a8a42afff82b",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-M2",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     6.1,
+     1.77
+    ],
+    "Max Pos Error": [
+     26.52
+    ],
+    "Avg Rot Error": [
+     3.96,
+     3.05
+    ],
+    "Max Rot Error": [
+     43.7
+    ],
+    "Avg Tip Pos Error": [
+     1.78,
+     0.75,
+     0.45,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.84,
+     0.96
+    ],
+    "Avg Total Time": [
+     1.63,
+     0.73
+    ],
+    "Avg Estimation Time": [
+     1.59,
+     0.72
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     8.33,
+     2.23
+    ]
+   },
+   "estimate": {
+    "sha256": "d0736143ad800fba059e0ecaea5eb145d81c3ac78b168d65d8453ab1d46bb3bc",
+    "sha256_without_run_ids": "615ff93753a3d1aa75c453634ddb8bdb8bf054238f2ae890e5f3bfa4671a9428",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-M3",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.91,
+     1.06
+    ],
+    "Max Pos Error": [
+     9.32
+    ],
+    "Avg Rot Error": [
+     1.96,
+     1.26
+    ],
+    "Max Rot Error": [
+     8.17
+    ],
+    "Avg Tip Pos Error": [
+     1.78,
+     0.75,
+     0.45,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.84,
+     0.96
+    ],
+    "Avg Total Time": [
+     1.09,
+     0.32
+    ],
+    "Avg Estimation Time": [
+     1.0,
+     0.32
+    ],
+    "Avg Query Time": [
+     0.09,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.8,
+     0.93
+    ]
+   },
+   "estimate": {
+    "sha256": "49b99a2a0dd8ab0cf9bfd8bb9f56e83fa75641089845fa0c43922cd4b9eed07c",
+    "sha256_without_run_ids": "622f9c09d668dac12434b8c7cb1ebb8e395a323d4f59f2be3bc2255d6f7cafb8",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-Legendre",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     18.97,
+     15.32
+    ],
+    "Max Pos Error": [
+     119.16
+    ],
+    "Avg Rot Error": [
+     37.54,
+     35.92
+    ],
+    "Max Rot Error": [
+     179.98
+    ],
+    "Avg Tip Pos Error": [
+     1.77,
+     0.75,
+     0.44,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.83,
+     0.96
+    ],
+    "Avg Total Time": [
+     1.8,
+     2.77
+    ],
+    "Avg Estimation Time": [
+     1.76,
+     2.77
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     11.07,
+     11.22
+    ]
+   },
+   "estimate": {
+    "sha256": "c92706ae94ed32acbd90e5e10860da1f6ffa16635155953f0effb70fd32eda24",
+    "sha256_without_run_ids": "0efb83f6fb9b5dc9a125528cb277ee016d03cd9b1744593bb2f347ead46c2cdd",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-FEMQuadratic",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     19.07,
+     8.28
+    ],
+    "Max Pos Error": [
+     69.36
+    ],
+    "Avg Rot Error": [
+     9.8,
+     4.93
+    ],
+    "Max Rot Error": [
+     55.79
+    ],
+    "Avg Tip Pos Error": [
+     1.78,
+     0.74,
+     0.45,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.84,
+     0.96
+    ],
+    "Avg Total Time": [
+     4.72,
+     7.4
+    ],
+    "Avg Estimation Time": [
+     4.68,
+     7.39
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     21.92,
+     30.72
+    ]
+   },
+   "estimate": {
+    "sha256": "d066c7c4693bf046abb4562ab71f6c4d870ffc69410361a7b9d1a05825da316f",
+    "sha256_without_run_ids": "b9a5eda157af8067178a0fe99261b1a4b41fb3f665a77f4d2baf361440ff3c6a",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S2-FEMCubic",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     18.51,
+     8.85
+    ],
+    "Max Pos Error": [
+     63.67
+    ],
+    "Avg Rot Error": [
+     12.58,
+     10.12
+    ],
+    "Max Rot Error": [
+     68.02
+    ],
+    "Avg Tip Pos Error": [
+     1.78,
+     0.75,
+     0.45,
+     0.19
+    ],
+    "Max Tip Pos Error": [
+     3.84,
+     0.96
+    ],
+    "Avg Total Time": [
+     5.22,
+     9.1
+    ],
+    "Avg Estimation Time": [
+     5.17,
+     9.1
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     23.65,
+     38.15
+    ]
+   },
+   "estimate": {
+    "sha256": "49495987d2782a9abda534e26a2f1f0ca80c4a72cf78990bed18506500c0343f",
+    "sha256_without_run_ids": "8c1d19d5d2a59de5144f781f60c5f8f0cdef4007d1b09499104830cfd9916492",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-B",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.49,
+     0.3
+    ],
+    "Max Pos Error": [
+     4.41
+    ],
+    "Avg Rot Error": [
+     62.39,
+     35.74
+    ],
+    "Max Rot Error": [
+     179.99
+    ],
+    "Avg Tip Pos Error": [
+     1.63,
+     0.68,
+     0.41,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.47,
+     0.87
+    ],
+    "Avg Total Time": [
+     3.58,
+     2.83
+    ],
+    "Avg Estimation Time": [
+     3.44,
+     2.82
+    ],
+    "Avg Query Time": [
+     0.14,
+     0.02
+    ],
+    "Avg Iterations": [
+     15.18,
+     9.94
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "c3ebb9b6374f6e00a721b3eaaf0e98bc2dd9c5c728cdcb243de5eb4a1514ff55",
+    "sha256_without_run_ids": "503828ba49326cd026da35aac64574677e6c5f11e71bf7cd0a9d58c0525e402b",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-M1",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.7,
+     0.41
+    ],
+    "Max Pos Error": [
+     7.3
+    ],
+    "Avg Rot Error": [
+     43.33,
+     19.75
+    ],
+    "Max Rot Error": [
+     179.99
+    ],
+    "Avg Tip Pos Error": [
+     1.6,
+     0.68,
+     0.4,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.56,
+     0.89
+    ],
+    "Avg Total Time": [
+     19.25,
+     12.83
+    ],
+    "Avg Estimation Time": [
+     19.13,
+     12.82
+    ],
+    "Avg Query Time": [
+     0.11,
+     0.03
+    ],
+    "Avg Iterations": [
+     85.9,
+     59.03
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "4ac3fa0030a70f921d00bd627ab87fc3fe6a21377ff43d66c3c152b1cdc4107f",
+    "sha256_without_run_ids": "c4ae2e62229c1e7b136b90b4cc3949f3967565cf36e1b9fc0046e43ef4825a74",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-M2",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.57,
+     0.32
+    ],
+    "Max Pos Error": [
+     4.52
+    ],
+    "Avg Rot Error": [
+     11.59,
+     8.01
+    ],
+    "Max Rot Error": [
+     53.23
+    ],
+    "Avg Tip Pos Error": [
+     1.66,
+     0.69,
+     0.41,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.54,
+     0.89
+    ],
+    "Avg Total Time": [
+     1.71,
+     0.49
+    ],
+    "Avg Estimation Time": [
+     1.67,
+     0.49
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     8.47,
+     1.33
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "69ce9c1b18cfc7feb9d0e9936f543d60e0238d86dbe911f98693bb3762711b5d",
+    "sha256_without_run_ids": "80c79d2716fe007a12cee651bd99956266fc81b9e44b461f507c9baf73a31d50",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-M3",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     2.05,
+     0.55
+    ],
+    "Max Pos Error": [
+     9.72
+    ],
+    "Avg Rot Error": [
+     38.75,
+     29.57
+    ],
+    "Max Rot Error": [
+     179.93
+    ],
+    "Avg Tip Pos Error": [
+     1.54,
+     0.68,
+     0.39,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.54,
+     0.89
+    ],
+    "Avg Total Time": [
+     37.08,
+     10.24
+    ],
+    "Avg Estimation Time": [
+     36.99,
+     10.24
+    ],
+    "Avg Query Time": [
+     0.08,
+     0.0
+    ],
+    "Avg Iterations": [
+     151.92,
+     42.37
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "19571107d0b9f8721523a2ba8488714d261a74f40060fc3d672caecdae7d8621",
+    "sha256_without_run_ids": "feba9c88f6bab43e09e72c65c6e36a1c54ab91cd825f8bde4d882b1f1db95825",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-Legendre",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     3.15,
+     1.25
+    ],
+    "Max Pos Error": [
+     19.26
+    ],
+    "Avg Rot Error": [
+     64.67,
+     32.1
+    ],
+    "Max Rot Error": [
+     180.0
+    ],
+    "Avg Tip Pos Error": [
+     1.63,
+     0.68,
+     0.41,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.54,
+     0.89
+    ],
+    "Avg Total Time": [
+     25.5,
+     14.32
+    ],
+    "Avg Estimation Time": [
+     25.46,
+     14.32
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.0
+    ],
+    "Avg Iterations": [
+     110.28,
+     62.88
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "72ffd978df2949e9a024caf1d3dc2aa65b07009105f543a120a9a3201863f716",
+    "sha256_without_run_ids": "5ce1728b4fa11d24ef1d2f48f70a90a548fd5e57fc3982ce5b8bc1c8c178cb6a",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-FEMQuadratic",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     3.2,
+     1.15
+    ],
+    "Max Pos Error": [
+     19.79
+    ],
+    "Avg Rot Error": [
+     26.51,
+     20.39
+    ],
+    "Max Rot Error": [
+     179.97
+    ],
+    "Avg Tip Pos Error": [
+     1.66,
+     0.69,
+     0.41,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.54,
+     0.89
+    ],
+    "Avg Total Time": [
+     6.65,
+     6.57
+    ],
+    "Avg Estimation Time": [
+     6.6,
+     6.57
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     26.77,
+     26.78
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "499ea2093f1d8152e894bc08358f91d7f04607273e2a5813a58e3cf12cc2900f",
+    "sha256_without_run_ids": "1c3b829f650882c2fa0b8c74001eb76ef5a1bedeb0f92f3d154e4807c780396b",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sim-S3-FEMCubic",
+   "printed": {
+    "Scenario": [
+     5.0
+    ],
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     2.65,
+     0.95
+    ],
+    "Max Pos Error": [
+     12.67
+    ],
+    "Avg Rot Error": [
+     19.87,
+     17.3
+    ],
+    "Max Rot Error": [
+     151.87
+    ],
+    "Avg Tip Pos Error": [
+     1.66,
+     0.69,
+     0.41,
+     0.17
+    ],
+    "Max Tip Pos Error": [
+     3.54,
+     0.89
+    ],
+    "Avg Total Time": [
+     5.68,
+     6.04
+    ],
+    "Avg Estimation Time": [
+     5.64,
+     6.04
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.0
+    ],
+    "Avg Iterations": [
+     22.72,
+     21.58
+    ],
+    "Output Saved": [
+     5.0
+    ],
+    "Performance data saved to": [
+     5.0
+    ]
+   },
+   "estimate": {
+    "sha256": "0427bbdc90b3c76a93a63505e81c943719db404f27eaff1efb06f5735238b71b",
+    "sha256_without_run_ids": "cbca6d86b85cfeb51575a67b566643285921cd76beee0e7a5cdf684d9e7b4933",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-B-c0.1",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.76,
+     1.03
+    ],
+    "Max Pos Error": [
+     7.51
+    ],
+    "Avg Rot Error": [
+     3.88,
+     2.24
+    ],
+    "Max Rot Error": [
+     14.31
+    ],
+    "Avg Tip Pos Error": [
+     0.19,
+     0.07,
+     0.05,
+     0.02
+    ],
+    "Max Tip Pos Error": [
+     0.35,
+     0.09
+    ],
+    "Avg Total Time": [
+     1.0,
+     0.48
+    ],
+    "Avg Estimation Time": [
+     0.85,
+     0.46
+    ],
+    "Avg Query Time": [
+     0.16,
+     0.03
+    ],
+    "Avg Iterations": [
+     3.9,
+     0.35
+    ]
+   },
+   "estimate": {
+    "sha256": "e699dd0dcff50800fa93817ddec7783bd9ba7d083416b42def4b054f36fa2be6",
+    "sha256_without_run_ids": "fbcdbd2674a17f392a55649373fbd9ce67c20893274109f23d06a74070816fa8",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M1-c0.1",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.59,
+     1.0
+    ],
+    "Max Pos Error": [
+     6.83
+    ],
+    "Avg Rot Error": [
+     3.44,
+     1.95
+    ],
+    "Max Rot Error": [
+     14.56
+    ],
+    "Avg Tip Pos Error": [
+     0.19,
+     0.07,
+     0.05,
+     0.02
+    ],
+    "Max Tip Pos Error": [
+     0.35,
+     0.09
+    ],
+    "Avg Total Time": [
+     1.09,
+     0.35
+    ],
+    "Avg Estimation Time": [
+     0.97,
+     0.33
+    ],
+    "Avg Query Time": [
+     0.12,
+     0.02
+    ],
+    "Avg Iterations": [
+     6.35,
+     0.48
+    ]
+   },
+   "estimate": {
+    "sha256": "fd3ed820cb47442d0fce64f477d93be9549a8600e2a1547079c40fa65b8f6b83",
+    "sha256_without_run_ids": "bc9097d636396bba2d4cf6c4f39b1cf3007368a623ebf84966fbb30dc40fc782",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M2-c0.1",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     0.77,
+     0.24
+    ],
+    "Max Pos Error": [
+     4.19
+    ],
+    "Avg Rot Error": [
+     1.41,
+     0.56
+    ],
+    "Max Rot Error": [
+     8.16
+    ],
+    "Avg Tip Pos Error": [
+     0.19,
+     0.07,
+     0.05,
+     0.02
+    ],
+    "Max Tip Pos Error": [
+     0.35,
+     0.09
+    ],
+    "Avg Total Time": [
+     1.31,
+     0.4
+    ],
+    "Avg Estimation Time": [
+     1.27,
+     0.39
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.7,
+     0.46
+    ]
+   },
+   "estimate": {
+    "sha256": "5fcb05c5777b1e95c211e6c5aeb3a7e593f5aa5e05ee970d738816ec1af2aac1",
+    "sha256_without_run_ids": "407a8a47249b07b642a304992d024f357bf1c523a80aac96d3b286d4adabb007",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M3-c0.1",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     0.47,
+     0.21
+    ],
+    "Max Pos Error": [
+     2.63
+    ],
+    "Avg Rot Error": [
+     1.09,
+     0.57
+    ],
+    "Max Rot Error": [
+     6.01
+    ],
+    "Avg Tip Pos Error": [
+     0.19,
+     0.07,
+     0.05,
+     0.02
+    ],
+    "Max Tip Pos Error": [
+     0.35,
+     0.09
+    ],
+    "Avg Total Time": [
+     1.09,
+     0.37
+    ],
+    "Avg Estimation Time": [
+     1.0,
+     0.36
+    ],
+    "Avg Query Time": [
+     0.09,
+     0.02
+    ],
+    "Avg Iterations": [
+     6.42,
+     0.71
+    ]
+   },
+   "estimate": {
+    "sha256": "df4917faf646ede973b7b40da97a9e37658f35ae495dae607883937c65e4143b",
+    "sha256_without_run_ids": "92fd245571f88b9f8c9c487d8733a22c8b7a225e2e867c7a9bd8ca24be9408be",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-B-c0.25",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.8,
+     1.01
+    ],
+    "Max Pos Error": [
+     7.43
+    ],
+    "Avg Rot Error": [
+     3.89,
+     2.24
+    ],
+    "Max Rot Error": [
+     14.34
+    ],
+    "Avg Tip Pos Error": [
+     0.47,
+     0.18,
+     0.12,
+     0.04
+    ],
+    "Max Tip Pos Error": [
+     0.88,
+     0.22
+    ],
+    "Avg Total Time": [
+     0.99,
+     0.43
+    ],
+    "Avg Estimation Time": [
+     0.83,
+     0.41
+    ],
+    "Avg Query Time": [
+     0.16,
+     0.03
+    ],
+    "Avg Iterations": [
+     3.88,
+     0.37
+    ]
+   },
+   "estimate": {
+    "sha256": "14f3a97ff92a77f476eb92d39c274dcfa75798b4538c27574dc058bbc8ee72f2",
+    "sha256_without_run_ids": "05f131fc09236a14d8c6d5d8a8cdf83d6d312f12b64628b555e0b95ed3577ee3",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M1-c0.25",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.64,
+     0.97
+    ],
+    "Max Pos Error": [
+     6.85
+    ],
+    "Avg Rot Error": [
+     3.46,
+     1.94
+    ],
+    "Max Rot Error": [
+     14.41
+    ],
+    "Avg Tip Pos Error": [
+     0.47,
+     0.18,
+     0.12,
+     0.04
+    ],
+    "Max Tip Pos Error": [
+     0.88,
+     0.22
+    ],
+    "Avg Total Time": [
+     1.07,
+     0.34
+    ],
+    "Avg Estimation Time": [
+     0.95,
+     0.33
+    ],
+    "Avg Query Time": [
+     0.12,
+     0.02
+    ],
+    "Avg Iterations": [
+     6.32,
+     0.47
+    ]
+   },
+   "estimate": {
+    "sha256": "d746835945ef626ecb914a6731c7d1d09bc3fbad6c9ce376d748d8befcee4dec",
+    "sha256_without_run_ids": "76bc3de86ebc3614e106fcacc5139dd7cbe9ebb6910059ecd174828b755e81d6",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M2-c0.25",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     0.85,
+     0.25
+    ],
+    "Max Pos Error": [
+     4.22
+    ],
+    "Avg Rot Error": [
+     1.42,
+     0.56
+    ],
+    "Max Rot Error": [
+     8.08
+    ],
+    "Avg Tip Pos Error": [
+     0.47,
+     0.18,
+     0.12,
+     0.04
+    ],
+    "Max Tip Pos Error": [
+     0.88,
+     0.22
+    ],
+    "Avg Total Time": [
+     1.25,
+     0.42
+    ],
+    "Avg Estimation Time": [
+     1.21,
+     0.41
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.65,
+     0.51
+    ]
+   },
+   "estimate": {
+    "sha256": "44f5b82ab31ea378bc595138cfda8bb7b5e292dc8d548e5f144024bb9cfe1c75",
+    "sha256_without_run_ids": "13c948fabb3b06107c6f4f35e7b35c3b35071c86a118f0028e1375a01aade07b",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M3-c0.25",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     0.84,
+     0.44
+    ],
+    "Max Pos Error": [
+     6.29
+    ],
+    "Avg Rot Error": [
+     1.39,
+     0.63
+    ],
+    "Max Rot Error": [
+     6.05
+    ],
+    "Avg Tip Pos Error": [
+     0.47,
+     0.18,
+     0.12,
+     0.04
+    ],
+    "Max Tip Pos Error": [
+     0.88,
+     0.22
+    ],
+    "Avg Total Time": [
+     1.36,
+     1.4
+    ],
+    "Avg Estimation Time": [
+     1.27,
+     1.4
+    ],
+    "Avg Query Time": [
+     0.09,
+     0.01
+    ],
+    "Avg Iterations": [
+     7.72,
+     6.08
+    ]
+   },
+   "estimate": {
+    "sha256": "e0253e689f457323bd5618b8e455a91a6ebf7713d995bcd2b55013158ab84b37",
+    "sha256_without_run_ids": "3fb06acf91bd4724dc0c0d9eec024d2ef59d4be3f1047581483d7b798d39bf96",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-B-c0.5",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.92,
+     0.96
+    ],
+    "Max Pos Error": [
+     7.28
+    ],
+    "Avg Rot Error": [
+     3.91,
+     2.22
+    ],
+    "Max Rot Error": [
+     14.41
+    ],
+    "Avg Tip Pos Error": [
+     0.94,
+     0.35,
+     0.23,
+     0.09
+    ],
+    "Max Tip Pos Error": [
+     1.75,
+     0.44
+    ],
+    "Avg Total Time": [
+     0.99,
+     0.47
+    ],
+    "Avg Estimation Time": [
+     0.83,
+     0.46
+    ],
+    "Avg Query Time": [
+     0.16,
+     0.03
+    ],
+    "Avg Iterations": [
+     3.88,
+     0.37
+    ]
+   },
+   "estimate": {
+    "sha256": "7fa76587f5dc0693aec782e5357cdcc340439d441e6f180dfeb5f15486cdc793",
+    "sha256_without_run_ids": "3caa7f4f7ecb108f0960e786b47e2c2d48ba3064960bac77a10e5dd2d0dca10a",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M1-c0.5",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.77,
+     0.92
+    ],
+    "Max Pos Error": [
+     6.87
+    ],
+    "Avg Rot Error": [
+     3.51,
+     1.92
+    ],
+    "Max Rot Error": [
+     14.28
+    ],
+    "Avg Tip Pos Error": [
+     0.94,
+     0.35,
+     0.23,
+     0.09
+    ],
+    "Max Tip Pos Error": [
+     1.76,
+     0.44
+    ],
+    "Avg Total Time": [
+     1.06,
+     0.37
+    ],
+    "Avg Estimation Time": [
+     0.94,
+     0.36
+    ],
+    "Avg Query Time": [
+     0.12,
+     0.02
+    ],
+    "Avg Iterations": [
+     6.33,
+     0.47
+    ]
+   },
+   "estimate": {
+    "sha256": "3911f5c6e1c69c38ab62fd2da65f80103d4a77533fe7c1e07b77b22f5bd7b287",
+    "sha256_without_run_ids": "79e365747084665ab0fcda54588f1b1ae134ce4c4a6e494d6ddf753627e501e7",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M2-c0.5",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.03,
+     0.28
+    ],
+    "Max Pos Error": [
+     4.37
+    ],
+    "Avg Rot Error": [
+     1.49,
+     0.55
+    ],
+    "Max Rot Error": [
+     7.96
+    ],
+    "Avg Tip Pos Error": [
+     0.94,
+     0.35,
+     0.23,
+     0.09
+    ],
+    "Max Tip Pos Error": [
+     1.76,
+     0.44
+    ],
+    "Avg Total Time": [
+     1.24,
+     0.32
+    ],
+    "Avg Estimation Time": [
+     1.2,
+     0.32
+    ],
+    "Avg Query Time": [
+     0.05,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.68,
+     0.53
+    ]
+   },
+   "estimate": {
+    "sha256": "2452b3f629899aec82ad92b619133a816e7f88b8e7f9a7ac5bc6992a64c1fe6f",
+    "sha256_without_run_ids": "f80661ec3509878ab93713c34a797bd2334b663f03a004bc445f9f36fe37ad5c",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M3-c0.5",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     1.62,
+     1.12
+    ],
+    "Max Pos Error": [
+     19.85
+    ],
+    "Avg Rot Error": [
+     2.29,
+     1.89
+    ],
+    "Max Rot Error": [
+     22.28
+    ],
+    "Avg Tip Pos Error": [
+     0.93,
+     0.35,
+     0.23,
+     0.09
+    ],
+    "Max Tip Pos Error": [
+     1.76,
+     0.44
+    ],
+    "Avg Total Time": [
+     3.0,
+     5.56
+    ],
+    "Avg Estimation Time": [
+     2.91,
+     5.56
+    ],
+    "Avg Query Time": [
+     0.09,
+     0.02
+    ],
+    "Avg Iterations": [
+     15.22,
+     25.64
+    ]
+   },
+   "estimate": {
+    "sha256": "2e9a888e43c611eed54545e9c1e5a1f04ea7ab53a7aa3c326264317c330156d5",
+    "sha256_without_run_ids": "564d53a593cb570e56da49697246778d3b6707d5fbf67d2758566dc089f09d13",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-B-c2",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     3.14,
+     0.86
+    ],
+    "Max Pos Error": [
+     7.06
+    ],
+    "Avg Rot Error": [
+     4.3,
+     2.1
+    ],
+    "Max Rot Error": [
+     14.94
+    ],
+    "Avg Tip Pos Error": [
+     3.72,
+     1.4,
+     0.93,
+     0.35
+    ],
+    "Max Tip Pos Error": [
+     6.88,
+     1.72
+    ],
+    "Avg Total Time": [
+     1.04,
+     0.44
+    ],
+    "Avg Estimation Time": [
+     0.88,
+     0.44
+    ],
+    "Avg Query Time": [
+     0.16,
+     0.02
+    ],
+    "Avg Iterations": [
+     3.92,
+     0.33
+    ]
+   },
+   "estimate": {
+    "sha256": "4950fe02fdc5dc2f7dbd39ffc01da4f6a48fee3120241c2aba4d378d432f65e3",
+    "sha256_without_run_ids": "d205ae599ff88066a53211a5e19fcf737e09b008a52db97393d3338aaa01e5e3",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M1-c2",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     3.03,
+     0.82
+    ],
+    "Max Pos Error": [
+     8.01
+    ],
+    "Avg Rot Error": [
+     4.06,
+     1.75
+    ],
+    "Max Rot Error": [
+     14.66
+    ],
+    "Avg Tip Pos Error": [
+     3.74,
+     1.4,
+     0.94,
+     0.35
+    ],
+    "Max Tip Pos Error": [
+     7.05,
+     1.76
+    ],
+    "Avg Total Time": [
+     1.08,
+     0.39
+    ],
+    "Avg Estimation Time": [
+     0.96,
+     0.37
+    ],
+    "Avg Query Time": [
+     0.12,
+     0.03
+    ],
+    "Avg Iterations": [
+     6.35,
+     0.51
+    ]
+   },
+   "estimate": {
+    "sha256": "d3cd1c3dcc81750d8319a46f748fdce997a0d34ee00bfb8d6936d522113de625",
+    "sha256_without_run_ids": "6f799cc604e645388a17a9500a4bb33413d79bb424ef8da5dcea477d3b276a50",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M2-c2",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     2.52,
+     0.68
+    ],
+    "Max Pos Error": [
+     7.18
+    ],
+    "Avg Rot Error": [
+     2.22,
+     0.54
+    ],
+    "Max Rot Error": [
+     7.28
+    ],
+    "Avg Tip Pos Error": [
+     3.74,
+     1.4,
+     0.94,
+     0.35
+    ],
+    "Max Tip Pos Error": [
+     7.05,
+     1.76
+    ],
+    "Avg Total Time": [
+     1.27,
+     0.32
+    ],
+    "Avg Estimation Time": [
+     1.22,
+     0.32
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.88,
+     0.41
+    ]
+   },
+   "estimate": {
+    "sha256": "770f7b6b6dec8e398fb2b6367027d38ea3ee1a5de756423cbfcedfd2c6b3d4c8",
+    "sha256_without_run_ids": "10304fbf3be6f4568a8fd7e43d2239e8bb08e99b1e2686a785388cea59a94117",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M3-c2",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     4.78,
+     2.37
+    ],
+    "Max Pos Error": [
+     29.76
+    ],
+    "Avg Rot Error": [
+     6.64,
+     5.75
+    ],
+    "Max Rot Error": [
+     55.11
+    ],
+    "Avg Tip Pos Error": [
+     3.62,
+     1.39,
+     0.91,
+     0.35
+    ],
+    "Max Tip Pos Error": [
+     6.98,
+     1.74
+    ],
+    "Avg Total Time": [
+     10.05,
+     13.5
+    ],
+    "Avg Estimation Time": [
+     9.97,
+     13.5
+    ],
+    "Avg Query Time": [
+     0.08,
+     0.01
+    ],
+    "Avg Iterations": [
+     46.92,
+     60.11
+    ]
+   },
+   "estimate": {
+    "sha256": "cd7045c15090af2c84e87c02210bd0145b2170dd782cd84ff0df61c515432a71",
+    "sha256_without_run_ids": "4c97e60188775eece5ec0fe736cbc00e11d294641c5121f285772ddb1ca4f5fb",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-B-c4",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     5.06,
+     1.31
+    ],
+    "Max Pos Error": [
+     13.36
+    ],
+    "Avg Rot Error": [
+     5.13,
+     2.02
+    ],
+    "Max Rot Error": [
+     16.03
+    ],
+    "Avg Tip Pos Error": [
+     7.33,
+     2.78,
+     1.83,
+     0.7
+    ],
+    "Max Tip Pos Error": [
+     13.36,
+     3.34
+    ],
+    "Avg Total Time": [
+     1.02,
+     0.49
+    ],
+    "Avg Estimation Time": [
+     0.86,
+     0.47
+    ],
+    "Avg Query Time": [
+     0.16,
+     0.03
+    ],
+    "Avg Iterations": [
+     3.97,
+     0.31
+    ]
+   },
+   "estimate": {
+    "sha256": "bd36a208502321170e00bd8f6ef1587a7bd610bf34c7120c162f64cfac24a179",
+    "sha256_without_run_ids": "912427699b48059e46732194decbae66590d68287f575df0cfe2abb05e41db83",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M1-c4",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     5.16,
+     1.36
+    ],
+    "Max Pos Error": [
+     14.23
+    ],
+    "Avg Rot Error": [
+     5.15,
+     1.68
+    ],
+    "Max Rot Error": [
+     15.92
+    ],
+    "Avg Tip Pos Error": [
+     7.49,
+     2.81,
+     1.87,
+     0.7
+    ],
+    "Max Tip Pos Error": [
+     14.09,
+     3.52
+    ],
+    "Avg Total Time": [
+     1.18,
+     0.75
+    ],
+    "Avg Estimation Time": [
+     1.06,
+     0.74
+    ],
+    "Avg Query Time": [
+     0.12,
+     0.02
+    ],
+    "Avg Iterations": [
+     6.8,
+     1.94
+    ]
+   },
+   "estimate": {
+    "sha256": "f191f07245bf4e57bbc27b005d4c849cea779e9b74f97ba98496dae692aabca9",
+    "sha256_without_run_ids": "dbda14894d2fa76a8c04d93b9e441d75932d6904e9ccb6b52bdcee916f1f57cf",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M2-c4",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     4.75,
+     1.32
+    ],
+    "Max Pos Error": [
+     14.4
+    ],
+    "Avg Rot Error": [
+     3.5,
+     0.74
+    ],
+    "Max Rot Error": [
+     8.92
+    ],
+    "Avg Tip Pos Error": [
+     7.49,
+     2.81,
+     1.87,
+     0.7
+    ],
+    "Max Tip Pos Error": [
+     14.09,
+     3.52
+    ],
+    "Avg Total Time": [
+     1.29,
+     0.39
+    ],
+    "Avg Estimation Time": [
+     1.24,
+     0.39
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.01
+    ],
+    "Avg Iterations": [
+     6.98,
+     0.34
+    ]
+   },
+   "estimate": {
+    "sha256": "4e312d3ca43e356eeb8952adcd5ebb8430a4329b60170c24ec4b5c7ee0c86b4d",
+    "sha256_without_run_ids": "9b4c809ca474133590af6cf8115b10debd27a966f13cb00291593641d13ec893",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M3-c4",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     7.86,
+     3.07
+    ],
+    "Max Pos Error": [
+     38.36
+    ],
+    "Avg Rot Error": [
+     10.28,
+     6.7
+    ],
+    "Max Rot Error": [
+     47.93
+    ],
+    "Avg Tip Pos Error": [
+     7.15,
+     2.77,
+     1.79,
+     0.69
+    ],
+    "Max Tip Pos Error": [
+     13.95,
+     3.49
+    ],
+    "Avg Total Time": [
+     14.1,
+     15.86
+    ],
+    "Avg Estimation Time": [
+     14.01,
+     15.86
+    ],
+    "Avg Query Time": [
+     0.08,
+     0.0
+    ],
+    "Avg Iterations": [
+     66.27,
+     72.97
+    ]
+   },
+   "estimate": {
+    "sha256": "533b35f00e9f7f3e7508d1bfb86dd6ce5dd6fc0d9bb12edb3f78f4fbe29d8fa2",
+    "sha256_without_run_ids": "025e1a2f514fd74736854c0118064b314f11be6eda47bef13c109ce0c049d90d",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-B-c8",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     8.73,
+     2.42
+    ],
+    "Max Pos Error": [
+     25.13
+    ],
+    "Avg Rot Error": [
+     7.19,
+     2.22
+    ],
+    "Max Rot Error": [
+     19.51
+    ],
+    "Avg Tip Pos Error": [
+     14.11,
+     5.43,
+     3.53,
+     1.36
+    ],
+    "Max Tip Pos Error": [
+     25.13,
+     6.28
+    ],
+    "Avg Total Time": [
+     1.06,
+     0.51
+    ],
+    "Avg Estimation Time": [
+     0.9,
+     0.49
+    ],
+    "Avg Query Time": [
+     0.16,
+     0.04
+    ],
+    "Avg Iterations": [
+     4.18,
+     0.5
+    ]
+   },
+   "estimate": {
+    "sha256": "410435c5df2269b3f6e92fca8595e2fae996b2811cc58c78c3a9a7b36668394b",
+    "sha256_without_run_ids": "fdb140528b5b2403e58f37e9f8080fb3ae976591c6f36ae0c96e59649f18a2e6",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M1-c8",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     9.76,
+     2.75
+    ],
+    "Max Pos Error": [
+     28.22
+    ],
+    "Avg Rot Error": [
+     7.78,
+     2.04
+    ],
+    "Max Rot Error": [
+     18.2
+    ],
+    "Avg Tip Pos Error": [
+     14.96,
+     5.61,
+     3.74,
+     1.4
+    ],
+    "Max Tip Pos Error": [
+     28.16,
+     7.04
+    ],
+    "Avg Total Time": [
+     2.19,
+     1.83
+    ],
+    "Avg Estimation Time": [
+     2.08,
+     1.83
+    ],
+    "Avg Query Time": [
+     0.11,
+     0.02
+    ],
+    "Avg Iterations": [
+     11.2,
+     7.48
+    ]
+   },
+   "estimate": {
+    "sha256": "6afd59beb4c5a741e0cd5833476923f695bfb4b153d85a981edcc3b2d67f38ee",
+    "sha256_without_run_ids": "8449c5fad753fdd726b164d49c18ac4e893ae3eee9328154eef05586c01cf231",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M2-c8",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     9.35,
+     2.63
+    ],
+    "Max Pos Error": [
+     28.72
+    ],
+    "Avg Rot Error": [
+     6.33,
+     1.37
+    ],
+    "Max Rot Error": [
+     17.83
+    ],
+    "Avg Tip Pos Error": [
+     14.96,
+     5.61,
+     3.74,
+     1.4
+    ],
+    "Max Tip Pos Error": [
+     28.16,
+     7.04
+    ],
+    "Avg Total Time": [
+     4.91,
+     8.48
+    ],
+    "Avg Estimation Time": [
+     4.87,
+     8.47
+    ],
+    "Avg Query Time": [
+     0.04,
+     0.0
+    ],
+    "Avg Iterations": [
+     21.42,
+     32.69
+    ]
+   },
+   "estimate": {
+    "sha256": "32c519e37e51584fb17739a7499665575dc59367418615f330751fb925213fd1",
+    "sha256_without_run_ids": "bba457fed14b31496b49af954e39589155d3fd419aeb442f706479e15f9ce205",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "sens-S1-M3-c8",
+   "printed": {
+    "Runs found": [
+     60.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Avg Pos Error": [
+     12.68,
+     4.12
+    ],
+    "Max Pos Error": [
+     47.25
+    ],
+    "Avg Rot Error": [
+     15.8,
+     8.09
+    ],
+    "Max Rot Error": [
+     72.84
+    ],
+    "Avg Tip Pos Error": [
+     14.08,
+     5.52,
+     3.52,
+     1.38
+    ],
+    "Max Tip Pos Error": [
+     27.89,
+     6.97
+    ],
+    "Avg Total Time": [
+     17.6,
+     14.89
+    ],
+    "Avg Estimation Time": [
+     17.52,
+     14.89
+    ],
+    "Avg Query Time": [
+     0.08,
+     0.0
+    ],
+    "Avg Iterations": [
+     81.47,
+     68.83
+    ]
+   },
+   "estimate": {
+    "sha256": "7dea1fb9646db288504265c7fb1180f737995883d2e085cb97f5514e659cfee5",
+    "sha256_without_run_ids": "93bb02c796653c09f7575b6ae641bfe4188843d86875afc004aae2d4ea120aba",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-123-B",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     0.801326,
+     0.191026
+    ],
+    "Max Pos Error": [
+     3.53523
+    ],
+    "Avg Tip Rot Error": [
+     8.30313,
+     4.46479,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     15.2254
+    ],
+    "Avg Total Time": [
+     4.75488,
+     1.11015
+    ],
+    "Avg Estimation Time": [
+     4.73473,
+     1.11068
+    ],
+    "Avg Query Time": [
+     0.02015,
+     0.00257741
+    ],
+    "Avg Iterations": [
+     13.6,
+     6.88767
+    ],
+    "Output Saved": [
+     123.0
+    ],
+    "Performance data saved to": [
+     123.0
+    ]
+   },
+   "estimate": {
+    "sha256": "b677898547d185d2cb4b546bf87106d9ae30fefe4cdc42dba00d4853fda4da8f",
+    "sha256_without_run_ids": "8b10a67c2d44145edff4b86811bd31330bd6a7482589183056d426d26eb9e9c2",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-123-M2",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.515621,
+     0.136152
+    ],
+    "Max Pos Error": [
+     3.55615
+    ],
+    "Avg Tip Rot Error": [
+     14.9619,
+     4.97675,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     20.5757
+    ],
+    "Avg Total Time": [
+     3.21433,
+     0.372048
+    ],
+    "Avg Estimation Time": [
+     3.21235,
+     0.372056
+    ],
+    "Avg Query Time": [
+     0.0019834,
+     0.000125176
+    ],
+    "Avg Iterations": [
+     11.8,
+     3.54401
+    ],
+    "Output Saved": [
+     123.0
+    ],
+    "Performance data saved to": [
+     123.0
+    ]
+   },
+   "estimate": {
+    "sha256": "f659c625fa378a1def2617aa01dacf455ac7195e1bf8feded59c48c36653112d",
+    "sha256_without_run_ids": "4c93a3994585cd6dc15a2377e1911022146b46c4c8f4274e92c0f3711400bd9d",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-123-B",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     4.8306,
+     1.13011
+    ],
+    "Max Pos Error": [
+     21.3829
+    ],
+    "Avg Tip Rot Error": [
+     22.8666,
+     8.36617,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     30.9873
+    ],
+    "Avg Total Time": [
+     3.86734,
+     2.14514
+    ],
+    "Avg Estimation Time": [
+     3.84615,
+     2.14647
+    ],
+    "Avg Query Time": [
+     0.0211914,
+     0.00177721
+    ],
+    "Avg Iterations": [
+     10.6,
+     5.31413
+    ],
+    "Output Saved": [
+     123.0
+    ],
+    "Performance data saved to": [
+     123.0
+    ]
+   },
+   "estimate": {
+    "sha256": "cfe5ba08d7c8e7ae888a32d927072117973d505f645f0e5089fa3e0b1f93eaee",
+    "sha256_without_run_ids": "a42c474032baf4dc017c606aa7969d4945f64a11f0b35d57cd49b9b3ac142365",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-123-M2",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.55338,
+     0.295556
+    ],
+    "Max Pos Error": [
+     5.64054
+    ],
+    "Avg Tip Rot Error": [
+     14.2001,
+     5.00909,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     19.2971
+    ],
+    "Avg Total Time": [
+     3.26677,
+     0.451328
+    ],
+    "Avg Estimation Time": [
+     3.26481,
+     0.451249
+    ],
+    "Avg Query Time": [
+     0.0019586,
+     0.000172595
+    ],
+    "Avg Iterations": [
+     11.8,
+     3.48712
+    ],
+    "Output Saved": [
+     123.0
+    ],
+    "Performance data saved to": [
+     123.0
+    ]
+   },
+   "estimate": {
+    "sha256": "8eb0337d5dc69a709ca4674be5dd47713ef5a18800164799e859c34fbf2c2042",
+    "sha256_without_run_ids": "73022b57f4709e27f908e061ba905c1b58e0da7f7f02269068c66d4d8006282d",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-567-B",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     1.16708,
+     0.272056
+    ],
+    "Max Pos Error": [
+     3.1783
+    ],
+    "Avg Tip Rot Error": [
+     11.8741,
+     1.14582,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     13.6444
+    ],
+    "Avg Total Time": [
+     4.54876,
+     1.49323
+    ],
+    "Avg Estimation Time": [
+     4.52887,
+     1.49428
+    ],
+    "Avg Query Time": [
+     0.0198916,
+     0.00129798
+    ],
+    "Avg Iterations": [
+     17.8,
+     4.9558
+    ],
+    "Output Saved": [
+     567.0
+    ],
+    "Performance data saved to": [
+     567.0
+    ]
+   },
+   "estimate": {
+    "sha256": "8bbb205f83575c293f51dc4c37a1e1b31434bbfd7a9e5acefd043d82ca8ef46d",
+    "sha256_without_run_ids": "3825a34a35274ad1001a9e358505287316bd9b8d108389232fda810b7a7d9f2a",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-567-M2",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.612126,
+     0.187787
+    ],
+    "Max Pos Error": [
+     2.82089
+    ],
+    "Avg Tip Rot Error": [
+     9.77343,
+     5.40791,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     17.4655
+    ],
+    "Avg Total Time": [
+     3.65138,
+     0.727313
+    ],
+    "Avg Estimation Time": [
+     3.64934,
+     0.727415
+    ],
+    "Avg Query Time": [
+     0.0020416,
+     0.000287364
+    ],
+    "Avg Iterations": [
+     12.6,
+     4.45421
+    ],
+    "Output Saved": [
+     567.0
+    ],
+    "Performance data saved to": [
+     567.0
+    ]
+   },
+   "estimate": {
+    "sha256": "55b3da41702f679513139551570c1c477e53e393857bd88436d7b842d821eae7",
+    "sha256_without_run_ids": "18fe40e7bdd9eae0f95f4600353d2e85f4566ffe4a108cb4087aa3b81a5f41df",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-567-B",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     7.59636,
+     2.58718
+    ],
+    "Max Pos Error": [
+     36.5901
+    ],
+    "Avg Tip Rot Error": [
+     63.3448,
+     23.7277,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     95.4007
+    ],
+    "Avg Total Time": [
+     5.49389,
+     1.88284
+    ],
+    "Avg Estimation Time": [
+     5.47527,
+     1.884
+    ],
+    "Avg Query Time": [
+     0.0186166,
+     0.00146359
+    ],
+    "Avg Iterations": [
+     16.0,
+     7.82304
+    ],
+    "Output Saved": [
+     567.0
+    ],
+    "Performance data saved to": [
+     567.0
+    ]
+   },
+   "estimate": {
+    "sha256": "a75a9d01df94a65b27a1427ded913c87ab5dcd676efe0abe08bb19e79e607fd5",
+    "sha256_without_run_ids": "90607d867d41c229f64f460ad2df98290d1185f9000e8078dc36ebbe58f12856",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-567-M2",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.84816,
+     0.801504
+    ],
+    "Max Pos Error": [
+     7.94332
+    ],
+    "Avg Tip Rot Error": [
+     10.1013,
+     5.75963,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     18.2822
+    ],
+    "Avg Total Time": [
+     3.37918,
+     0.722554
+    ],
+    "Avg Estimation Time": [
+     3.37729,
+     0.722598
+    ],
+    "Avg Query Time": [
+     0.0018834,
+     0.000121788
+    ],
+    "Avg Iterations": [
+     12.8,
+     4.87442
+    ],
+    "Output Saved": [
+     567.0
+    ],
+    "Performance data saved to": [
+     567.0
+    ]
+   },
+   "estimate": {
+    "sha256": "90101dd19ff9e53be84336c7b2036bbd6b50f5492f1284ef97c7e5aeee1d07ca",
+    "sha256_without_run_ids": "cc1107af59b51e4f650756cfc5576fa19a1b7ba011a0e471075aca6c33452fae",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-91011-B",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     0.729629,
+     0.101239
+    ],
+    "Max Pos Error": [
+     1.89513
+    ],
+    "Avg Tip Rot Error": [
+     8.0198,
+     4.90737,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     15.8336
+    ],
+    "Avg Total Time": [
+     4.52014,
+     0.592187
+    ],
+    "Avg Estimation Time": [
+     4.50004,
+     0.593018
+    ],
+    "Avg Query Time": [
+     0.0201,
+     0.00199463
+    ],
+    "Avg Iterations": [
+     11.8,
+     2.22711
+    ],
+    "Output Saved": [
+     91011.0
+    ],
+    "Performance data saved to": [
+     91011.0
+    ]
+   },
+   "estimate": {
+    "sha256": "31b29599e79defda9f758e29fbf28a984875c35972c93eddd97aea8b1ad0e6e9",
+    "sha256_without_run_ids": "d79093ce378ae55be028bee16b875fc0e714afadad60909296c0fc728d02919d",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-91011-M2",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.497386,
+     0.0611732
+    ],
+    "Max Pos Error": [
+     1.90178
+    ],
+    "Avg Tip Rot Error": [
+     6.27571,
+     4.32548,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     12.8618
+    ],
+    "Avg Total Time": [
+     2.93122,
+     0.919431
+    ],
+    "Avg Estimation Time": [
+     2.9297,
+     0.919114
+    ],
+    "Avg Query Time": [
+     0.0015166,
+     0.000334094
+    ],
+    "Avg Iterations": [
+     10.8,
+     2.71293
+    ],
+    "Output Saved": [
+     91011.0
+    ],
+    "Performance data saved to": [
+     91011.0
+    ]
+   },
+   "estimate": {
+    "sha256": "78326155a265e2ef88f02de6ff9e948f75d3bcdee6e822e42b07d898f591d090",
+    "sha256_without_run_ids": "4eb1870c9531d99e8048c1304803e28b479b4d16e3ebd15ae5582baa6eb14b05",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-91011-B",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     4.76239,
+     1.97584
+    ],
+    "Max Pos Error": [
+     20.2373
+    ],
+    "Avg Tip Rot Error": [
+     29.6665,
+     8.3075,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     38.803
+    ],
+    "Avg Total Time": [
+     9.24481,
+     7.32508
+    ],
+    "Avg Estimation Time": [
+     9.22945,
+     7.32552
+    ],
+    "Avg Query Time": [
+     0.0153584,
+     0.00271744
+    ],
+    "Avg Iterations": [
+     29.2,
+     22.9295
+    ],
+    "Output Saved": [
+     91011.0
+    ],
+    "Performance data saved to": [
+     91011.0
+    ]
+   },
+   "estimate": {
+    "sha256": "7fdde8be14f5b67552b46d97274fdbc9638658a13f5971712c0e247f09551d05",
+    "sha256_without_run_ids": "82daf2d85136b5419cc3186f902edc82ab6cfae3214c9d32f9ded0985ac0fbe0",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-91011-M2",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     5.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.51145,
+     0.324902
+    ],
+    "Max Pos Error": [
+     5.66973
+    ],
+    "Avg Tip Rot Error": [
+     6.52411,
+     4.58172,
+     4.0,
+     5.0
+    ],
+    "Max Tip Rot Error": [
+     13.464
+    ],
+    "Avg Total Time": [
+     4.10621,
+     0.735728
+    ],
+    "Avg Estimation Time": [
+     4.10361,
+     0.735626
+    ],
+    "Avg Query Time": [
+     0.0026002,
+     0.0003148
+    ],
+    "Avg Iterations": [
+     11.0,
+     3.4641
+    ],
+    "Output Saved": [
+     91011.0
+    ],
+    "Performance data saved to": [
+     91011.0
+    ]
+   },
+   "estimate": {
+    "sha256": "f5499796488e11c9d7aefee9a89f20ea7a4b50397bdc8ab4ae842f928b48251d",
+    "sha256_without_run_ids": "40d38aaf3cef9c0d7ed10400136d344cece5545e24fb521e701562a7417d9e74",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-all-B",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     20.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     0.821541,
+     0.281242
+    ],
+    "Max Pos Error": [
+     3.82172
+    ],
+    "Avg Tip Rot Error": [
+     9.39899,
+     4.26453,
+     12.0,
+     20.0
+    ],
+    "Max Tip Rot Error": [
+     15.8336
+    ],
+    "Avg Total Time": [
+     2.9532,
+     1.70666
+    ],
+    "Avg Estimation Time": [
+     2.93744,
+     1.70515
+    ],
+    "Avg Query Time": [
+     0.0157647,
+     0.0030407
+    ],
+    "Avg Iterations": [
+     12.55,
+     5.87771
+    ]
+   },
+   "estimate": {
+    "sha256": "ef59639933463c6dc5733dfc0cf9bf1f7d36725cf1e1e353b4c7f0220e74f186",
+    "sha256_without_run_ids": "0b3c596b43c8c6c19df18bde1a5c0cec52bf12187ad5f12303ba4fe385ffca18",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-all-M2",
+   "printed": {
+    "Measurements": [
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     20.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.525942,
+     0.147274
+    ],
+    "Max Pos Error": [
+     3.84318
+    ],
+    "Avg Tip Rot Error": [
+     10.337,
+     6.0807,
+     12.0,
+     20.0
+    ],
+    "Max Tip Rot Error": [
+     20.5757
+    ],
+    "Avg Total Time": [
+     2.30369,
+     0.995245
+    ],
+    "Avg Estimation Time": [
+     2.30207,
+     0.995115
+    ],
+    "Avg Query Time": [
+     0.001623,
+     0.000515295
+    ],
+    "Avg Iterations": [
+     11.05,
+     3.48533
+    ]
+   },
+   "estimate": {
+    "sha256": "1c5cf011849f1d6c549b3d3882bb6a83e66492e1dce30d2384bb0832e2c0c487",
+    "sha256_without_run_ids": "85a3154bf01e297cee2e7afacd1fa65e3f361913f9152186fbc3d69bbb159b61",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-all-B",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     20.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     4.64409,
+     2.79632
+    ],
+    "Max Pos Error": [
+     36.5901
+    ],
+    "Avg Tip Rot Error": [
+     38.626,
+     23.3927,
+     12.0,
+     20.0
+    ],
+    "Max Tip Rot Error": [
+     95.4007
+    ],
+    "Avg Total Time": [
+     4.32007,
+     3.7564
+    ],
+    "Avg Estimation Time": [
+     4.30327,
+     3.75733
+    ],
+    "Avg Query Time": [
+     0.0167915,
+     0.00503394
+    ],
+    "Avg Iterations": [
+     16.1,
+     14.8152
+    ]
+   },
+   "estimate": {
+    "sha256": "3190c42bb1f57cd4790a16e731bc3ff5182d4bb6e3473837b32cf83ff8882ef7",
+    "sha256_without_run_ids": "00022df3e7f3404060158db0f8709fa9fc30e30c736fbc71faf4ced89f068bc3",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-all-M2",
+   "printed": {
+    "Measurements": [
+     6.0,
+     8.0,
+     10.0
+    ],
+    "Runs found": [
+     20.0
+    ],
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.56407,
+     0.497718
+    ],
+    "Max Pos Error": [
+     7.94332
+    ],
+    "Avg Tip Rot Error": [
+     10.2752,
+     6.02113,
+     12.0,
+     20.0
+    ],
+    "Max Tip Rot Error": [
+     19.2971
+    ],
+    "Avg Total Time": [
+     2.26178,
+     0.943043
+    ],
+    "Avg Estimation Time": [
+     2.26014,
+     0.942754
+    ],
+    "Avg Query Time": [
+     0.00163945,
+     0.000406031
+    ],
+    "Avg Iterations": [
+     11.1,
+     3.80657
+    ]
+   },
+   "estimate": {
+    "sha256": "4285c6a973d933ab08a13326570ad9d2a2c11b9c79aa87753f4aed63849bbd95",
+    "sha256_without_run_ids": "522361f3c1087557369a06db3cb1df600863261833ed00782a9a4b16471a9c55",
+    "run_ids": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  }
+ ]
+}

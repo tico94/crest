@@ -1,0 +1,16 @@
+# Proposed method with cubic B-spline strain bases: method M3 of the reference publication
+# ([Ticozzi2026, Table I]). Linear strain components fixed to the reference strain.
+schema: crest/method/v1
+name: M3_bspline
+label: "M3 (B-spline)"
+description: "Proposed: Magnus-expansion factor graph, strain field from clamped cubic B-splines; linear strains fixed to the reference strain (method M3 of [Ticozzi2026])."
+method: proposed
+estimation_nodes: 11
+proposed:
+  basis: bspline
+  dofs_per_component: [8, 10, 5, 0, 0, 0] # control points (8, 10, 5, -1, -1, -1), S = 23
+  divisions: 1
+  strain_prior_sigma: [3000, 3000, 3000, 30, 30, 30]
+  magnus_sigma: 1.0e-6
+query:
+  dense_points_between_nodes: 5

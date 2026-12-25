@@ -1,0 +1,251 @@
+{
+ "schema": "crest/reference/v1",
+ "setup": "default",
+ "gtsam_version": "4.3.0",
+ "machine": {
+  "os": "linux",
+  "arch": "x86_64",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.80GHz",
+  "GLIBC_TUNABLES": null
+ },
+ "entries": [
+  {
+   "id": "exp-E1-parallel-B",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     0.588131,
+     0.113586
+    ],
+    "Max Pos Error": [
+     3.82172
+    ],
+    "Avg Total Time": [
+     3.81178,
+     0.735977
+    ],
+    "Avg Estimation Time": [
+     3.77327,
+     0.739653
+    ],
+    "Avg Query Time": [
+     0.0385046,
+     0.00796064
+    ],
+    "Avg Iterations": [
+     7.0,
+     1.09545
+    ],
+    "Output Saved": [
+     1.0,
+     86.0,
+     64.0,
+     1.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "efe6bcc6f7c9e50e18b2d3735384c9fc8c6a072000be889e89ac22c1fb141853",
+    "sha256_without_run_ids": "f3b7bede89b4c2bcb342a84d9c3bbc289bcb88e12ae24a0aa9bb887995303bbd",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-parallel-M2",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.478633,
+     0.136484
+    ],
+    "Max Pos Error": [
+     3.84318
+    ],
+    "Avg Total Time": [
+     8.96087,
+     0.799105
+    ],
+    "Avg Estimation Time": [
+     8.95704,
+     0.799315
+    ],
+    "Avg Query Time": [
+     0.0038384,
+     0.000319335
+    ],
+    "Avg Iterations": [
+     9.0,
+     1.26491
+    ],
+    "Output Saved": [
+     1.0,
+     86.0,
+     64.0,
+     1.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "049e2ff1095ee224399d13f465855809d9e4b7c116d607c93f89a00be0b83bf9",
+    "sha256_without_run_ids": "2a618348fb85550894e02bbf4ce29c28d203ec5d4c762a2a9ecb9a078d86eba4",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-parallel-B",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     1.38699,
+     0.172381
+    ],
+    "Max Pos Error": [
+     4.09021
+    ],
+    "Avg Total Time": [
+     5.09853,
+     1.53033
+    ],
+    "Avg Estimation Time": [
+     5.04884,
+     1.53031
+    ],
+    "Avg Query Time": [
+     0.0496916,
+     0.0155501
+    ],
+    "Avg Iterations": [
+     8.6,
+     2.15407
+    ],
+    "Output Saved": [
+     1.0,
+     86.0,
+     64.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "36941e92139db5362468b4c6ac7ad589d571875b1e9edfa13b8fcb6b34d0f656",
+    "sha256_without_run_ids": "f51a78c71716fe38731dab88ef612f833f24387c2ea84549fc0bf84ebe94c3bb",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-parallel-M2",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.34329,
+     0.15243
+    ],
+    "Max Pos Error": [
+     3.91495
+    ],
+    "Avg Total Time": [
+     9.22485,
+     1.33415
+    ],
+    "Avg Estimation Time": [
+     9.22023,
+     1.33313
+    ],
+    "Avg Query Time": [
+     0.004626,
+     0.0013772
+    ],
+    "Avg Iterations": [
+     8.8,
+     1.16619
+    ],
+    "Output Saved": [
+     1.0,
+     86.0,
+     64.0,
+     2.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "4d5e8a026e238c5471bf0f9a5eff25fc536d9ee1141ca5e9751193d40d316d4b",
+    "sha256_without_run_ids": "32368f991b9e776161a8973e9c449dbd28d519b180aea8abbe77eb15b8ddac4f",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  }
+ ]
+}

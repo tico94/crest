@@ -1,0 +1,74 @@
+# Documentation site (MkDocs; Python API with mkdocstrings, C++ API with Doxygen through
+# tools/mkdocs_hooks.py). Build in the docs environment (env/docs.yml) from the repository root:
+#   mkdocs build --strict
+site_name: crest
+site_description: Continuum-robot state estimation with Magnus-expansion factor graphs
+docs_dir: docs
+site_dir: site
+use_directory_urls: false
+strict: true
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+theme:
+  name: material
+  features: [navigation.sections, navigation.top, content.code.copy, search.highlight]
+  palette:
+    - scheme: default
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [python]
+          options:
+            docstring_style: google
+            show_source: false
+            show_root_heading: true
+            heading_level: 2
+            members_order: source
+            show_signature_annotations: true
+            separate_signature: true
+hooks:
+  - tools/mkdocs_hooks.py
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quickstart:
+      - Simulated data: quickstart-simulation.md
+      - Experimental data: quickstart-experimental.md
+  - User guide:
+      - Concepts and conventions: concepts.md
+      - Methods: methods.md
+      - Strain bases: bases.md
+      - Measurements: measurements.md
+      - Robot configurations: robots.md
+      - Configuration reference: configuration.md
+      - Outputs: outputs.md
+      - Data formats: data_formats.md
+      - Command-line interface: cli.md
+      - C++ applications: estimation.md
+  - Visualization:
+      - Figures and tables: plotting.md
+      - Blender renders: rendering.md
+  - Reproducing the paper: reproducing.md
+  - Extending: extending.md
+  - API reference:
+      - Python: api/python.md
+      - C++: api/cpp.md
+  - Citing and references: citing.md

@@ -1,0 +1,14 @@
+# Baseline: continuum-robot state estimation by GP regression on SE(3) [Lilge2022], method B of
+# the reference publication. Qc in [angular; linear] ordering: 1000 for the angular entries, the
+# value of the results of [Ticozzi2026]; [Lilge2022, Sec. 3.2.3] reports 100 (docs/methods.md).
+schema: crest/method/v1
+name: B_baseline
+label: "B (baseline)"
+description: "Baseline [Lilge2022]: GP regression on SE(3); poses and strains at the nodes, white-noise-on-strain-rate prior between nodes (method B of [Ticozzi2026])."
+method: baseline
+estimation_nodes: 11
+baseline:
+  Qc_diag: [1000, 1000, 1000, 1, 1, 1]
+  relative_error_tol: 1.0e-9
+query:
+  dense_points_between_nodes: 5

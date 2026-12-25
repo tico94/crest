@@ -1,0 +1,63 @@
+# Continuous integration: the default installation of README.md on Linux and macOS (Apple Silicon),
+# then the C++ and Python tests, the paper reproduction against the reference results, and the
+# strict documentation build.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-14]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          miniforge-version: latest
+          auto-activate-base: true
+          activate-environment: ""
+
+      - name: Install (scripts/install.sh; builds and runs the C++ tests)
+        run: bash scripts/install.sh
+
+      - name: crest doctor
+        run: |
+          conda activate crest
+          crest doctor
+
+      - name: Python tests
+        run: |
+          conda activate crest
+          python -m pytest -q python/tests
+
+      - name: Paper reproduction (default setup)
+        run: |
+          conda activate crest
+          crest paper reproduce --out results/paper --discard-outputs
+
+      - name: Documentation
+        run: |
+          case "$(uname -s)" in
+            Darwin) conda create -y -n crest-docs --file env/docs-explicit-osx-arm64.txt ;;
+            Linux)  conda create -y -n crest-docs --file env/docs-explicit-linux-64.txt ;;
+          esac
+          conda run -n crest-docs mkdocs build --strict
+
+      - name: Paper reproduction report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper-reproduce-${{ matrix.os }}
+          path: results/paper/paper_reproduce.md
+          if-no-files-found: ignore

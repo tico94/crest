@@ -1,0 +1,11 @@
+# Experimental runs with parallel (straight) tendon routing (runs 16 to 20 of the UIUC dataset; not
+# reported in [Ticozzi2026]), scenario E1 (disks 2, 4, 6, 8, 10 measured; errors at all 11 disks), the
+# proposed method (linear FEM bases) against the baseline. No tip directions were recorded for these runs.
+schema: crest/run/v1
+name: E1_parallel
+data: {mode: experimental, dataset: uiuc_tdcr, runs: [16, 17, 18, 19, 20]}
+scenario: E1
+measurements: null
+methods: [proposed-vs-baseline]
+output: {directory: results/E1_parallel, overwrite: false}
+post: {plots: default, render: false}

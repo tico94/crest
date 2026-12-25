@@ -1,0 +1,32 @@
+# Example robot of docs/robots.md ("Defining a new robot"): a hollow backbone, one tendon of half a
+# turn and three straight tendons, five random load cases. `python tools/gt_tool.py pipeline` takes this file
+# through the whole pipeline: ground truth (MATLAB), dataset, measurements, estimation.
+schema: crest/robot/v1
+name: T4_hollow_half_turn
+description: Example single-segment TDCR of the robot guide; hollow backbone, one half-turn helical and three straight tendons.
+provenance: docs/robots.md (example)
+backbone:
+  length: 0.3                  # m
+  cross_section:
+    type: circular             # hollow, since inner_radius > 0
+    outer_radius: 1.2e-3       # m
+    inner_radius: 0.8e-3       # m
+  material:
+    youngs_modulus: 54.0e+9    # Pa (write exponents with a sign: YAML 1.1)
+    poisson_ratio: 0.3
+    density: 6450              # kg/m^3; stored, unused by the static solver
+disks:
+  count: 12                    # disks at s_k = k L / 12
+  mass: 3.0e-3                 # kg; stored, unused by the static solver
+tendons:                       # hole angle at disk k: theta0 + turns * (k/count) * 2*pi
+  - {radius: 8.0e-3, theta0: "pi/4",   turns: 0.5}   # half a turn base to tip
+  - {radius: 8.0e-3, theta0: "3*pi/4", turns: 0}
+  - {radius: 8.0e-3, theta0: "5*pi/4", turns: 0}
+  - {radius: 8.0e-3, theta0: "7*pi/4", turns: 0}
+gt_generation:
+  n_runs: 5
+  seed: 11                     # MATLAB rng(11, 'twister'); failed cases are replaced from the same stream
+  tendon_tension: {min: 0.0, max: 10.0}   # N, per tendon
+  tip_force: {min: -0.5, max: 0.5}        # N, per component, base frame
+  tip_moment: {min: 0.0, max: 0.0}
+  certification: {prefer: direct}

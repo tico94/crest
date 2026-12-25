@@ -1,0 +1,24 @@
+schema: crest/exp-hardware/v1
+dataset: uiuc_tdcr
+# Dimensions of the reconfigurable TDCR of the experimental dataset [Dash2026]. Used by crest render
+# (docs/rendering.md); nothing here enters estimation.
+source: "Dash, Golden, and Krishnan, IEEE RoboSoft 2026 [Dash2026]"
+length_m: 0.27                     # nominal total length
+segments: 10                       # ten segments of nominal length 27 mm
+segment_length_m: 0.027
+backbone:
+  material: Nitinol wire
+  diameter_m: 1.0e-3
+disks:
+  count: 11                        # spacer disks; the first sits at the root (drawn as the base)
+  outer_radius_m: 10.0e-3
+  first_at_root: true
+mass_per_length_kg_per_m: 0.074    # approximate
+tendon:
+  count: 1
+  material: nylon monofilament
+  diameter_m: 0.45e-3
+  radial_offset_m: 8.0e-3          # from the backbone centerline
+  routing: parallel                # as described for the manipulator; the routing of the rotated-disk groups (tags 123, 567, 91011) is not described
+visual:                            # display-only values not in the source
+  disk_thickness_m: null           # null: renderer default (docs/rendering.md)

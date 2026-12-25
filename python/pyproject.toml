@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+# Installed in editable mode from the repository (scripts/install.sh):
+#   pip install --no-build-isolation --no-deps -e python
+# The package finds the presets (configs/), datasets (data/), and reference results (references/) in the
+# repository that contains it, so a non-editable install is not supported. setuptools comes from the
+# locked environment (env/explicit-*.txt), hence no build isolation.
+
+[project]
+name = "crest"
+version = "0.1.0"
+description = "Continuum-robot state estimation with Magnus-expansion factor graphs (Python interface)"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pyyaml",
+  "pydantic>=2",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+# Documentation build; the locked environment is env/docs.yml (conda-forge, with Doxygen).
+docs = ["mkdocs", "mkdocs-material", "mkdocstrings-python", "pymdown-extensions"]
+
+[project.scripts]
+crest = "crest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crest*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

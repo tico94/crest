@@ -1,0 +1,14 @@
+schema: crest/scenario/v1
+name: S1_pose
+description: Poses at L/2 and L ([Ticozzi2026, Sec. IV-B], scenario S1).
+applies_to: simulated
+sensors:                       # order defines the RNG consumption order (paper mode)
+  - {type: pose, s: [0.5, 1.0], s_unit: fraction}
+noise:                         # sampling standard deviations ([Ticozzi2026, Sec. IV-A])
+  position: 1.0e-3             # m
+  rotation: 1.0e-2             # rad
+  strain: [0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+noise_model:
+  variance_inflation: 10       # Sigma = 10 sigma^2 ([Ticozzi2026, Sec. IV-B])
+  scale: 1.0                   # c of [Ticozzi2026, Sec. IV-E]: multiplies the position and rotation sigmas
+rng: {mode: paper, seed: 42}   # paper | portable (docs/measurements.md)

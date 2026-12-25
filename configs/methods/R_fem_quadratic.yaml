@@ -1,0 +1,16 @@
+# Proposed method with quadratic FEM strain bases, elements (4, 4, 1, 0, 1, 1); not a method of the
+# reference publication.
+schema: crest/method/v1
+name: R_fem_quadratic
+label: "Quadratic FEM"
+description: "Proposed: Magnus-expansion factor graph, strain field from piecewise-quadratic elements (not a method of [Ticozzi2026])."
+method: proposed
+estimation_nodes: 11
+proposed:
+  basis: fem_quadratic
+  dofs_per_component: [9, 9, 3, 0, 3, 3]  # elements (4, 4, 1, 0, 1, 1)
+  divisions: 1
+  strain_prior_sigma: [3000, 3000, 3000, 30, 30, 30]
+  magnus_sigma: 1.0e-6
+query:
+  dense_points_between_nodes: 5

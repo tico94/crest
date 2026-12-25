@@ -1,0 +1,20 @@
+schema: crest/scenario/v1
+name: S2_strain_pose
+description: Strains at L/4, L/2, 3L/4 and a pose at L ([Ticozzi2026, Sec. IV-B], scenario S2).
+applies_to: simulated
+# With 11 nodes the strain readings at L/4 and 3L/4 lie exactly between two nodes. The baseline
+# models the strain as a state at its nodes, so each reading must be attached to one: the
+# estimator takes the nearest node, std::round(s / ds), and rounds the exact ties 2.5 and 7.5 away from
+# zero, so the readings taken at s = 0.10 m and 0.30 m act at nodes 3 and 8 (s = 0.12 m and 0.32 m),
+# half a node spacing from where they were taken. The proposed method evaluates its continuous
+# strain field Phi(s) q + xi* at the exact arclength of each reading ([Ticozzi2026, Eq. (11)]) and is not
+# affected. crest_synthesize --check baseline and crest_validate print this per reading (docs/concepts.md).
+sensors:                       # in this order: strains first, then the tip pose
+  - {type: strain, s: [0.25, 0.5, 0.75], s_unit: fraction}
+  - {type: pose, s: [1.0], s_unit: fraction}
+noise:
+  position: 1.0e-3
+  rotation: 1.0e-2
+  strain: [0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+noise_model: {variance_inflation: 10, scale: 1.0}
+rng: {mode: paper, seed: 42}

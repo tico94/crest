@@ -1,0 +1,23 @@
+schema: crest/dataset/v1
+name: uiuc_tdcr
+kind: experimental
+description: Triangulated disk positions and measured tip directions of a reconfigurable TDCR (20 runs, 11 disks).
+files:
+  runs: {path: runs.bin, format: exp_posdir, bytes: 34164, sha256: 833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce}
+  groups: {path: groups.yaml, format: groups_yaml, bytes: 3243, sha256: 2827d86acd21a2452b2faff06a91d132e8a0e5c2b19dae1485b2e0c71a9d89f1}
+  hardware: {path: hardware.yaml, format: hardware_yaml, bytes: 1130, sha256: e6a9f676fa41c711be1fe4ae801dcccd1b8ded42b237281a2e637da551fbfb7a}
+content:
+  n_runs: 20
+  run_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  disks_per_run: 11
+  disk_arclengths_m: [0.0, 0.027000000000000003, 0.054, 0.08099999999999999, 0.108, 0.13499999999999998, 0.162, 0.189, 0.216, 0.243, 0.27]
+  runs_with_tip_direction: [1, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15]
+provenance:
+  created: "2026-09-28"
+  sources:
+    - {path: runs.bin, note: "triangulated disk centers and tip directions of the experiments of [Ticozzi2026, Sec. V]"}
+  notes:
+    - hardware.yaml holds the robot dimensions of [Dash2026], used for renders only.
+citations: [Ticozzi2026, Dash2026]
+local_only: false
+notice: null

@@ -1,0 +1,15 @@
+# Proposed method with monomial strain bases: method M1 of the reference publication ([Ticozzi2026, Table I]).
+schema: crest/method/v1
+name: M1_monomial
+label: "M1 (monomial)"
+description: "Proposed: Magnus-expansion factor graph, strain field from global monomials in the arclength (method M1 of [Ticozzi2026])."
+method: proposed
+estimation_nodes: 11
+proposed:
+  basis: monomial
+  dofs_per_component: [5, 5, 4, 1, 2, 2]  # degrees (4, 4, 3, 0, 1, 1), S = 19
+  divisions: 1
+  strain_prior_sigma: [3000, 3000, 3000, 30, 30, 30]
+  magnus_sigma: 1.0e-6
+query:
+  dense_points_between_nodes: 5

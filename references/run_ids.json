@@ -1,0 +1,67 @@
+{
+ "_comment": "Run ids of the experimental runs in the estimate files of the published setup, which number the runs of each disk group from 1, and their ids in the dataset (data/exp/uiuc_tdcr/groups.yaml).",
+ "123": {
+  "published": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dataset": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "567": {
+  "published": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dataset": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "91011": {
+  "published": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dataset": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ "parallel": {
+  "published": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "dataset": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ }
+}

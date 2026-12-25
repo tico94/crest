@@ -1,0 +1,7 @@
+# As S3.yaml without methods: `crest run` asks for them (the proposed method with linear FEM by
+# default); with --non-interactive it stops with an error unless --methods is given.
+schema: crest/run/v1
+name: S3_ask_method
+data: {mode: simulated, dataset: C1_helical, runs: all}
+scenario: S3_position
+output: {directory: results/S3_ask_method, overwrite: false}

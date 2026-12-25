@@ -1,0 +1,37 @@
+schema: crest/robot/v1
+name: C1_helical
+description: Single-segment TDCR of the RA-L simulations, one helical and two straight tendons.
+provenance: simulated robot of [Ticozzi2026, Sec. IV]
+backbone:
+  length: 0.4                  # m (L)
+  cross_section:
+    type: circular             # solid, since inner_radius is 0
+    outer_radius: 1.0e-3       # m (ro)
+    inner_radius: 0.0          # m (ri)
+  material:
+    youngs_modulus: 54.0e+9    # Pa (E)
+    poisson_ratio: 0.3         # (nu); G = E / (2 (1 + nu))
+    density: 6450              # kg/m^3 (rho_bb); stored, unused by the static solver (no gravity)
+disks:
+  count: 15                    # disks at s_k = k L / count, k = 1..count (n = 15)
+  mass: 5.0e-3                 # kg; stored, unused by the static solver
+tendons:                       # hole angle at disk k: theta0 + turns * (k/count) * 2*pi; base holes at theta0
+  - {radius: 10.0e-3, theta0: "0",      turns: 1}   # helical, one revolution (theta1 = 0 + prog * (2 * pi))
+  - {radius: 10.0e-3, theta0: "2*pi/3", turns: 0}   # straight (theta2 = 2 * pi / 3)
+  - {radius: 10.0e-3, theta0: "4*pi/3", turns: 0}   # straight (theta3 = 4 * pi / 3)
+solver:                        # values of VCref_solver_helical.m
+  points_per_subsegment: 25
+  fsolve: {function_tolerance: 1.0e-4, max_function_evaluations: 3500}
+  ode45: {abs_tol: 1.0e-6, rel_tol: 1.0e-3}
+gt_generation:                 # this dataset: load cases sampled once by main_CosseratRod_Helical.m (no fixed seed), kept in loads.csv
+  n_runs: 60
+  seed: null                   # the original sampling had no fixed seed; loads.csv preserves the sampled loads
+  load_cases: loads.csv
+  tendon_tension: {min: 0.0, max: 20.0}   # N, i.i.d. uniform per tendon
+  tip_force: {min: -1.5, max: 1.5}        # N, i.i.d. uniform per component, base frame
+  tip_moment: {min: 0.0, max: 0.0}
+  certification: {prefer: direct}         # solveHelicalCertified options, as in regenerateHelicalBatchGT.m
+visual:                        # visual-only rendering parameters (no effect on the ground truth)
+  disk_outer_radius: 12.5e-3   # m; the experimental robot's disk-to-routing-radius ratio (10 mm / 8 mm) times 10 mm
+  disk_thickness: 2.0e-3       # m
+  tendon_radius: 0.225e-3      # m; the 0.45 mm tendon of the experimental robot

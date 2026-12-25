@@ -1,0 +1,243 @@
+{
+ "schema": "crest/reference/v1",
+ "setup": "published",
+ "gtsam_version": "4.3a0",
+ "machine": {
+  "os": "macos",
+  "arch": "arm64",
+  "cpu": "Apple M4 Pro",
+  "GLIBC_TUNABLES": null
+ },
+ "entries": [
+  {
+   "id": "exp-E1-parallel-B",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     0.588131,
+     0.113586
+    ],
+    "Max Pos Error": [
+     3.82172
+    ],
+    "Avg Total Time": [
+     1.41332,
+     0.493842
+    ],
+    "Avg Estimation Time": [
+     1.39738,
+     0.489842
+    ],
+    "Avg Query Time": [
+     0.01595,
+     0.00415284
+    ],
+    "Avg Iterations": [
+     7.0,
+     1.09545
+    ],
+    "Output Saved": [
+     64.0,
+     1.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "f632e5645cf47d30189df1bfb4fad61d1c1f75a3343d9342f3f8511c4406d719",
+    "sha256_without_run_ids": "bfba2180afe8825ab29ae73911c4a8787564d727013d49edf4d1886820cbcfce",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-parallel-M2",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.478633,
+     0.136483
+    ],
+    "Max Pos Error": [
+     3.84318
+    ],
+    "Avg Total Time": [
+     1.68929,
+     0.114212
+    ],
+    "Avg Estimation Time": [
+     1.68788,
+     0.114155
+    ],
+    "Avg Query Time": [
+     0.0014082,
+     0.000113177
+    ],
+    "Avg Iterations": [
+     9.0,
+     1.26491
+    ],
+    "Output Saved": [
+     64.0,
+     1.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "c0dc09c982cc129a2f045e7bb42769a57a2e42faeba8b64d3cd5df7477015a85",
+    "sha256_without_run_ids": "9a6d7d56ef4f7244751b79aa7050933aa558796b5ffff55bb78250b64e2ab632",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-parallel-B",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     1.38699,
+     0.172381
+    ],
+    "Max Pos Error": [
+     4.09021
+    ],
+    "Avg Total Time": [
+     2.27046,
+     0.981778
+    ],
+    "Avg Estimation Time": [
+     2.25579,
+     0.982399
+    ],
+    "Avg Query Time": [
+     0.0146668,
+     0.00138481
+    ],
+    "Avg Iterations": [
+     8.6,
+     2.15407
+    ],
+    "Output Saved": [
+     64.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "b42be2efcf786328e3b168b5e7c11d4bcb20eff329211657ca2310888c4ec697",
+    "sha256_without_run_ids": "22e93b4bdee99bcff7e970f7c5e37118f09df928822fc0e6b7a5a83020c09ed9",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-parallel-M2",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.34329,
+     0.152433
+    ],
+    "Max Pos Error": [
+     3.91495
+    ],
+    "Avg Total Time": [
+     1.71588,
+     0.113761
+    ],
+    "Avg Estimation Time": [
+     1.71448,
+     0.11382
+    ],
+    "Avg Query Time": [
+     0.0014004,
+     9.70517e-05
+    ],
+    "Avg Iterations": [
+     8.8,
+     1.16619
+    ],
+    "Output Saved": [
+     64.0,
+     2.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "92a59e0be1dda9a72037333ef179d538660c23b313cf8f90d8efe47d7e3e2225",
+    "sha256_without_run_ids": "f995022759d835bc64263680b0e9b2d51930b1d08f518ffa80598df096b8c703",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  }
+ ]
+}

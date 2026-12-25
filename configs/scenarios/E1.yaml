@@ -1,0 +1,8 @@
+schema: crest/scenario/v1
+name: E1
+description: Triangulated positions of disks 2, 4, 6, 8, 10 ([Ticozzi2026, Sec. V-B], scenario E1); errors at all 11 disks.
+applies_to: experimental
+active_disks: [2, 4, 6, 8, 10]   # 0-based disk indices
+noise_model: {position: 1.0e-3, variance_inflation: 10}
+                                 # the disks lie on estimation nodes when estimation_nodes - 1 is a
+                                 # multiple of 10; otherwise crest warns

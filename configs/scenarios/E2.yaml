@@ -1,0 +1,6 @@
+schema: crest/scenario/v1
+name: E2
+description: Triangulated positions of disks 6, 8, 10 ([Ticozzi2026, Sec. V-B], scenario E2); errors at all 11 disks.
+applies_to: experimental
+active_disks: [6, 8, 10]
+noise_model: {position: 1.0e-3, variance_inflation: 10}

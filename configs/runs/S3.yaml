@@ -1,0 +1,20 @@
+# Simulated quickstart: scenario S3 of [Ticozzi2026] (five noisy positions along the backbone) on
+# robot C1, the proposed method with linear FEM bases against the baseline, on the same measurements.
+# Run from the repository root: crest run configs/runs/S3.yaml
+# The measurement set is the one of the publication, so the results are the same on every machine
+# up to the solver differences of the default setup (docs/reproducing.md).
+schema: crest/run/v1
+name: S3
+data:
+  mode: simulated              # simulated (perfect GT) | experimental (reconstructed GT)
+  dataset: C1_helical          # registered dataset, or a folder such as data/sim/C1_helical
+  runs: all                    # all | [ids]
+scenario: null                 # a scenario (configs/scenarios/) synthesizes new measurements
+measurements: data/paper/measurements/S3.json   # an existing measurement set skips synthesis
+methods: [proposed-vs-baseline]   # sets, presets, or files (crest methods list); if absent, crest run asks
+output:
+  directory: results/S3        # relative to the working directory
+  overwrite: false
+post:
+  plots: default               # default | none
+  render: false                # Blender renders

@@ -1,0 +1,742 @@
+{
+ "tool": "crest_synthesize",
+ "build_info": "setup: published\ngtsam: 4.3a0\ncompiler: Clang 19.1.7\nstdlib: libc++ 190107\n",
+ "paper_position_order_of_this_build": "xyz",
+ "rng_mode": "paper",
+ "sets": {
+  "S1": {
+   "file": "S1.json",
+   "sha256": "f270a84e665751f90080db726d3a753280c7460d3f3194c3e42639f916fc7b49",
+   "entries": [
+    "sim-S1-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.001,
+     "rotation": 0.01,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S2": {
+   "file": "S2.json",
+   "sha256": "fe22cbf8e2d766af34d0daf66ef6140dcc8c0602cd4c084115c80089ef5bc986",
+   "entries": [
+    "sim-S2-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S2_strain_pose",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "strain",
+      "s": [
+       0.25,
+       0.5,
+       0.75
+      ],
+      "s_unit": "fraction"
+     },
+     {
+      "type": "pose",
+      "s": [
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.001,
+     "rotation": 0.01,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S3": {
+   "file": "S3.json",
+   "sha256": "69285af49d7677d4f2b8044ac8b263a9e5ec98b7bda3903c40148926c9ddb270",
+   "entries": [
+    "sim-S3-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S3_position",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "position",
+      "s": [
+       0.2,
+       0.4,
+       0.6,
+       0.8,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.001,
+     "rotation": 0.01,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S1_c0.1": {
+   "file": "S1_c0.1.json",
+   "sha256": "921416ab21aa02c7c9c62cea22407a7d49886efb6ca6ba3dc4b140b8e358a3d0",
+   "entries": [
+    "sens-S1-*-c0.1"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose_c0.1",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.0001,
+     "rotation": 0.001,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S1_c0.25": {
+   "file": "S1_c0.25.json",
+   "sha256": "b5d245f23d182d838f779d8f83e1085392186d929ffc3681bc4f8bb83589d560",
+   "entries": [
+    "sens-S1-*-c0.25"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose_c0.25",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.00025,
+     "rotation": 0.0025,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S1_c0.5": {
+   "file": "S1_c0.5.json",
+   "sha256": "53b72d1f9bf64777933f870c6fbe8f754b7351c84a023e7b21e949674e32fa57",
+   "entries": [
+    "sens-S1-*-c0.5"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose_c0.5",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.0005,
+     "rotation": 0.005,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S1_c2": {
+   "file": "S1_c2.json",
+   "sha256": "b6dc3e7e882c90e4f7f14c6b1628f717d6e37da7b49efa11b1a9b986c1c2de67",
+   "entries": [
+    "sens-S1-*-c2"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose_c2",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.002,
+     "rotation": 0.02,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S1_c4": {
+   "file": "S1_c4.json",
+   "sha256": "3a84a0954f246c365c0725b6e2965dce4548d291bc7470f8ed04af93fe5bfb3c",
+   "entries": [
+    "sens-S1-*-c4"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose_c4",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.004,
+     "rotation": 0.04,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "S1_c8": {
+   "file": "S1_c8.json",
+   "sha256": "fcad67d3f8c2933741f07c7c218a0be0c397bd9e874af5a633dacc5bbdd3bc85",
+   "entries": [
+    "sens-S1-*-c8"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "S1_pose_c8",
+    "data": {
+     "mode": "simulated",
+     "name": "C1_helical",
+     "path": "data/sim/C1_helical/gt.bin",
+     "sha256": "58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0",
+     "runs": null
+    },
+    "nodes": 11,
+    "sensors": [
+     {
+      "type": "pose",
+      "s": [
+       0.5,
+       1.0
+      ],
+      "s_unit": "fraction"
+     }
+    ],
+    "noise": {
+     "position": 0.008,
+     "rotation": 0.08,
+     "strain": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ]
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "paper",
+     "seed": 42,
+     "position_draw_order": "xyz"
+    }
+   }
+  },
+  "E1_123": {
+   "file": "E1_123.json",
+   "sha256": "ccb0e9f63812a792270cbfbb6927392abd6e52a4a5d77eb3f2d6d4cdedb503e7",
+   "entries": [
+    "exp-E1-123-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E1_123",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E2_123": {
+   "file": "E2_123.json",
+   "sha256": "9b553ecdade51ef619743be37789b03e8d93645521d37750aa7e86e669514f42",
+   "entries": [
+    "exp-E2-123-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E2_123",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E1_567": {
+   "file": "E1_567.json",
+   "sha256": "f95a12e88f6115203cf6788d437b49447c861384eae026766688493270427459",
+   "entries": [
+    "exp-E1-567-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E1_567",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E2_567": {
+   "file": "E2_567.json",
+   "sha256": "865c7f0f769ee57cef1d74a8c34975177a28ea8ced0b65cfb38b95059c20aac3",
+   "entries": [
+    "exp-E2-567-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E2_567",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E1_91011": {
+   "file": "E1_91011.json",
+   "sha256": "c886dcac3bfe49d9421800685cb966827fde10ef82f1088d3d727ef77d4e7edd",
+   "entries": [
+    "exp-E1-91011-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E1_91011",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E2_91011": {
+   "file": "E2_91011.json",
+   "sha256": "0c9492cb74a535afdbb7e4aee205ef23db9144e8c144db1f89e842b0c873fa9a",
+   "entries": [
+    "exp-E2-91011-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E2_91011",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    "nodes": 11,
+    "active_disks": [
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E1_all": {
+   "file": "E1_all.json",
+   "sha256": "52dc37e922c8b031daa928797e02d78c6c490e3fb9ca6fd5bd7dc2c282fc1ce4",
+   "entries": [
+    "exp-E1-all-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E1_all",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": null
+    },
+    "nodes": 11,
+    "active_disks": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  },
+  "E2_all": {
+   "file": "E2_all.json",
+   "sha256": "73c0a9eef18a0933e4b48d4c6c224d1187147cb80862750e17db039188defdae",
+   "entries": [
+    "exp-E2-all-*"
+   ],
+   "request": {
+    "schema": "crest/synthesis/v1",
+    "scenario": "E2_all",
+    "data": {
+     "mode": "experimental",
+     "name": "uiuc_tdcr",
+     "path": "data/exp/uiuc_tdcr/runs.bin",
+     "sha256": "833fbe0918fa249ac4c224b6cd3d1621091f2ef88d30c26c3901ba0c890a80ce",
+     "runs": null
+    },
+    "nodes": 11,
+    "active_disks": [
+     6,
+     8,
+     10
+    ],
+    "noise": {
+     "position": 0.001
+    },
+    "variance_inflation": 10.0,
+    "rng": {
+     "mode": "none",
+     "seed": null
+    }
+   }
+  }
+ }
+}

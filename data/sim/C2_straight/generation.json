@@ -1,0 +1,37 @@
+{
+  "schema": "crest/gt-generation/v1",
+  "robot": "C2_straight",
+  "matlab_version": "24.2.0.2773142 (R2024b) Update 2",
+  "computer": "MACA64",
+  "finished": "2026-10-28T11:44:13",
+  "elapsed_s": 385.59258095833331,
+  "n_runs": 25,
+  "num_tendons": 3,
+  "n_disks": 15,
+  "length_m": 0.4,
+  "loads_file": "data/sim/C1_helical/loads.csv",
+  "case_label": "C1_case",
+  "seed": [],
+  "replacement_seed": 2,
+  "max_attempts": 5,
+  "ranges": {
+    "tension_N": [
+      0,
+      20
+    ],
+    "tip_force_N": [
+      -1.5,
+      1.5
+    ],
+    "tip_moment_Nm": [
+      0,
+      0
+    ]
+  },
+  "prefer": "direct",
+  "replacements": [],
+  "n_direct": 25,
+  "n_continuation": 0,
+  "bistable_runs": [],
+  "max_abs_res": 1.845580870352137E-7
+}

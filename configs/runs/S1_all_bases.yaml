@@ -1,0 +1,11 @@
+# Simulated comparison of the strain bases: scenario S1 (noisy poses at L/2 and L) on robot C1,
+# the proposed method with each of the six basis presets (`crest methods info all-bases`), on the
+# same measurements.
+schema: crest/run/v1
+name: S1_all_bases
+data: {mode: simulated, dataset: C1_helical, runs: all}
+scenario: S1_pose
+measurements: null
+methods: [all-bases]
+output: {directory: results/S1_all_bases, overwrite: false}
+post: {plots: default, render: false}

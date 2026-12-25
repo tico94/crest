@@ -1,0 +1,54 @@
+{
+  "schema": "crest/gt-generation/v1",
+  "robot": "C3_two_helices",
+  "matlab_version": "24.2.0.2773142 (R2024b) Update 2",
+  "computer": "MACA64",
+  "finished": "2026-10-28T11:53:07",
+  "elapsed_s": 522.27950420833338,
+  "n_runs": 25,
+  "num_tendons": 3,
+  "n_disks": 15,
+  "length_m": 0.4,
+  "loads_file": "data/sim/C1_helical/loads.csv",
+  "case_label": "C1_case",
+  "seed": [],
+  "replacement_seed": 3,
+  "max_attempts": 5,
+  "ranges": {
+    "tension_N": [
+      0,
+      20
+    ],
+    "tip_force_N": [
+      -1.5,
+      1.5
+    ],
+    "tip_moment_Nm": [
+      0,
+      0
+    ]
+  },
+  "prefer": "direct",
+  "replacements": {
+    "run_id": 21,
+    "original": [
+      1.0067997347675908,
+      4.5737516803980558,
+      16.683781221126043,
+      -1.453065921900496,
+      1.0911325951624966,
+      -1.2657928408925283,
+      0,
+      0,
+      0
+    ],
+    "attempts": 1,
+    "reasons": [
+      "direct solve finds a different equilibrium"
+    ]
+  },
+  "n_direct": 21,
+  "n_continuation": 4,
+  "bistable_runs": [],
+  "max_abs_res": 3.632870010372713E-7
+}

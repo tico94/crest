@@ -1,0 +1,10 @@
+# Experimental quickstart: scenario E1 of [Ticozzi2026, Sec. V-B] (disks 2, 4, 6, 8, 10 measured;
+# errors at all 11 disks) on the UIUC dataset, the proposed method (linear FEM bases) against the baseline.
+schema: crest/run/v1
+name: E1
+data: {mode: experimental, dataset: uiuc_tdcr, runs: all}
+scenario: E1
+measurements: null
+methods: [proposed-vs-baseline]
+output: {directory: results/E1, overwrite: false}
+post: {plots: default, render: false}

@@ -1,0 +1,38 @@
+schema: crest/robot/v1
+name: C2_straight
+description: Single-segment TDCR with the C1 backbone and disks and three straight tendons (parallel to the backbone).
+provenance: backbone, disks, and solver of C1
+backbone:
+  length: 0.4                  # m (L)
+  cross_section:
+    type: circular             # solid, since inner_radius is 0
+    outer_radius: 1.0e-3       # m (ro)
+    inner_radius: 0.0          # m (ri)
+  material:
+    youngs_modulus: 54.0e+9    # Pa (E)
+    poisson_ratio: 0.3         # (nu); G = E / (2 (1 + nu))
+    density: 6450              # kg/m^3 (rho_bb); stored, unused by the static solver (no gravity)
+disks:
+  count: 15                    # disks at s_k = k L / count, k = 1..count (n = 15)
+  mass: 5.0e-3                 # kg; stored, unused by the static solver
+tendons:                       # hole angle at disk k: theta0 + turns * (k/count) * 2*pi; base holes at theta0
+  - {radius: 10.0e-3, theta0: "0",      turns: 0}   # straight
+  - {radius: 10.0e-3, theta0: "2*pi/3", turns: 0}   # straight
+  - {radius: 10.0e-3, theta0: "4*pi/3", turns: 0}   # straight
+solver:                        # values of VCref_solver_helical.m
+  points_per_subsegment: 25
+  fsolve: {function_tolerance: 1.0e-4, max_function_evaluations: 3500}
+  ode45: {abs_tol: 1.0e-6, rel_tol: 1.0e-3}
+gt_generation:                 # the first 25 of the 60 load cases of C1; replacements only for cases that fail certification
+  n_runs: 25                   # the first 25 rows of load_cases (run ids 1 to 25)
+  load_cases: data/sim/C1_helical/loads.csv   # relative to the repository root
+  load_case_label: C1_case
+  replacement_seed: 2                     # MATLAB rng(replacement_seed, 'twister'), at most 5 draws per failed case
+  tendon_tension: {min: 0.0, max: 20.0}       # N, ranges of [Ticozzi2026, Sec. IV-A], used for replacements
+  tip_force: {min: -1.5, max: 1.5}
+  tip_moment: {min: 0.0, max: 0.0}
+  certification: {prefer: direct}
+visual:                        # visual-only rendering parameters (no effect on the ground truth)
+  disk_outer_radius: 12.5e-3   # m; the experimental robot's disk-to-routing-radius ratio (10 mm / 8 mm) times 10 mm
+  disk_thickness: 2.0e-3       # m
+  tendon_radius: 0.225e-3      # m; the 0.45 mm tendon of the experimental robot

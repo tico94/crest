@@ -1,0 +1,37 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 25, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": { "CMAKE_EXPORT_COMPILE_COMMANDS": "ON" }
+    },
+    { "name": "release", "displayName": "Release", "inherits": "base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" } },
+    { "name": "debug", "displayName": "Debug", "inherits": "base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" } },
+    { "name": "conda", "displayName": "Release, active conda environment (default setup)", "inherits": "release",
+      "cacheVariables": { "CMAKE_PREFIX_PATH": "$env{CONDA_PREFIX}", "CMAKE_INSTALL_PREFIX": "$env{CONDA_PREFIX}" } },
+    { "name": "published", "displayName": "Published setup (macOS arm64; not the supported configuration)", "inherits": "release",
+      "cacheVariables": {
+        "CREST_PUBLISHED_SETUP": "ON",
+        "GTSAM_DIR": "$env{CREST_PUBLISHED_GTSAM_DIR}",
+        "CMAKE_PREFIX_PATH": "$env{CONDA_PREFIX}",
+        "CMAKE_CXX_COMPILER": "$env{CONDA_PREFIX}/bin/clang++",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      } }
+  ],
+  "buildPresets": [
+    { "name": "release", "configurePreset": "release" },
+    { "name": "debug", "configurePreset": "debug" },
+    { "name": "conda", "configurePreset": "conda" },
+    { "name": "published", "configurePreset": "published" }
+  ],
+  "testPresets": [
+    { "name": "conda", "configurePreset": "conda", "output": { "outputOnFailure": true } },
+    { "name": "published", "configurePreset": "published", "output": { "outputOnFailure": true } }
+  ]
+}

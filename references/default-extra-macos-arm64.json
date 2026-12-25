@@ -1,0 +1,247 @@
+{
+ "schema": "crest/reference/v1",
+ "setup": "default",
+ "gtsam_version": "4.3.0",
+ "machine": {
+  "os": "macos",
+  "arch": "arm64",
+  "cpu": "Apple M4 Pro",
+  "GLIBC_TUNABLES": null
+ },
+ "entries": [
+  {
+   "id": "exp-E1-parallel-B",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     0.588131,
+     0.113586
+    ],
+    "Max Pos Error": [
+     3.82172
+    ],
+    "Avg Total Time": [
+     1.40675,
+     0.677161
+    ],
+    "Avg Estimation Time": [
+     1.39302,
+     0.677166
+    ],
+    "Avg Query Time": [
+     0.013725,
+     9.68112e-05
+    ],
+    "Avg Iterations": [
+     7.0,
+     1.09545
+    ],
+    "Output Saved": [
+     1.0,
+     64.0,
+     1.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "3c74b1aeeba19e58143dec5a2ab22de262d49b04b56deb86a4722fb7d8b15a8b",
+    "sha256_without_run_ids": "edc465db1e688930451e8c5a23a9b9a7896c7dc6a0676c98c8d93cadcb167811",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E1-parallel-M2",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     0.478633,
+     0.136484
+    ],
+    "Max Pos Error": [
+     3.84318
+    ],
+    "Avg Total Time": [
+     3.31389,
+     0.309144
+    ],
+    "Avg Estimation Time": [
+     3.31253,
+     0.309125
+    ],
+    "Avg Query Time": [
+     0.0013584,
+     4.25187e-05
+    ],
+    "Avg Iterations": [
+     9.0,
+     1.26491
+    ],
+    "Output Saved": [
+     1.0,
+     64.0,
+     1.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "f33a60a245dfa5e6b123c137517755ad78d06c0a3cf54f599c022982c1b50820",
+    "sha256_without_run_ids": "2080e818349a8dfecd5324059fbf10c8865de084ef43a00698c36286017a1674",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-parallel-B",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Avg Pos Error": [
+     1.38699,
+     0.172381
+    ],
+    "Max Pos Error": [
+     4.09021
+    ],
+    "Avg Total Time": [
+     1.86333,
+     0.700269
+    ],
+    "Avg Estimation Time": [
+     1.84978,
+     0.700311
+    ],
+    "Avg Query Time": [
+     0.0135418,
+     0.000114699
+    ],
+    "Avg Iterations": [
+     8.6,
+     2.15407
+    ],
+    "Output Saved": [
+     1.0,
+     64.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "c26e6f06ac8b7dde432196ec9ff1115170cf13f2e991ccafad5963e788e25f61",
+    "sha256_without_run_ids": "363bbc6157f2ab7685e57f4ec6cc6ef6c6aef06ebf7a481d7f995cfd2571cb95",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "id": "exp-E2-parallel-M2",
+   "printed": {
+    "Estimation Nodes": [
+     11.0
+    ],
+    "Interp Points/Seg": [
+     5.0
+    ],
+    "Dense Output Nodes": [
+     61.0
+    ],
+    "Strain DOFs": [
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0,
+     5.0
+    ],
+    "Avg Pos Error": [
+     1.34329,
+     0.15243
+    ],
+    "Max Pos Error": [
+     3.91495
+    ],
+    "Avg Total Time": [
+     3.01682,
+     0.2366
+    ],
+    "Avg Estimation Time": [
+     3.01536,
+     0.236539
+    ],
+    "Avg Query Time": [
+     0.0014666,
+     0.0001095
+    ],
+    "Avg Iterations": [
+     8.8,
+     1.16619
+    ],
+    "Output Saved": [
+     1.0,
+     64.0,
+     2.0,
+     2.0,
+     1.0
+    ]
+   },
+   "estimate": {
+    "sha256": "ccb9b28068d07621347440723e8d7f1d5ef55fedbf9b9e216e0dcbfdf59d08a7",
+    "sha256_without_run_ids": "adade7d3e8f18321a4c51458b72a9763520429665df258ff3100cda66cabf499",
+    "run_ids": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  }
+ ]
+}

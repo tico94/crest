@@ -1,0 +1,16 @@
+# Documentation environment: builds the MkDocs site with the Python API (mkdocstrings)
+# and the C++ API (Doxygen). Separate from the crest environment, whose locks define the default
+# setup; nothing here is needed to build or run crest. Locked in env/docs-explicit-<platform>.txt
+# (micromamba env export --explicit --md5, or conda list --explicit --md5).
+name: crest-docs
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - mkdocs
+  - mkdocs-material
+  - mkdocstrings-python
+  - pymdown-extensions
+  - doxygen
+  - ruff

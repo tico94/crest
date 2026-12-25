@@ -1,0 +1,28 @@
+schema: crest/dataset/v1
+name: C1_helical
+kind: simulated
+description: Single-segment TDCR of the RA-L simulations, one helical and two straight tendons; 60 certified static equilibria.
+files:
+  gt: {path: gt.bin, format: gt_batch, bytes: 3292804, sha256: 58ea82da23730417e35d641c0ed431e49e4c241ee7bbbfb18cc8a68c960a32f0}
+  loads: {path: loads.csv, format: loads_csv, bytes: 7256, sha256: f2c1957af0a21ff7ce829ddc8a5040ae5ff45e866cb2bf15f1039ebdc49b7648}
+  certificate: {path: certificate.csv, format: certificate_csv, bytes: 4338, sha256: 7ee6b6655b9b909a5871280ba35105ef29d2fa48057572c32793c335a864572a}
+  robot: {path: robot.yaml, format: robot_yaml, bytes: 2293, sha256: d38a86608abfe46b74f761eecfec9bd7920b02dd6fae25d1c4027df657541d02}
+  routing_plot: {path: routing.png, format: png, bytes: 124710, sha256: a5cf467d594fef0f8170c7d395d1f35a42ec5635191ce61968a182345e41edb0}
+content:
+  n_runs: 60
+  run_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
+  samples_per_run: 361
+  length_m: 0.4
+  grid: uniform
+  grid_tolerance_m: 2.0e-16      # measured maximum 1.11e-16 m (README, "Arclength grid")
+provenance:
+  created: "2026-10-01"
+  generator: >-
+    Helical-routing extension of the Cosserat-rod model of tdcr-modeling [Rao2021] (now
+    matlab/gt/crest_tdcr_solve_1seg.m) with certification (matlab/gt/crest_solve_certified.m)
+  sources:
+    - {path: loads.csv, note: "load cases sampled once (tensions uniform in [0, 20] N, tip force components uniform in [-1.5, 1.5] N) without a fixed seed"}
+  notes:
+    - crest gt generate with configs/robots/C1_helical.yaml reproduces runs 1 to 25 of gt.bin bit for bit (MATLAB R2024b).
+citations: [Ticozzi2026, Rao2021]
+local_only: false

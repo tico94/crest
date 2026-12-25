@@ -1,0 +1,29 @@
+schema: crest/robot/v1
+name: test_4tendons
+description: Test robot with the C1 backbone and disks and four straight tendons.
+provenance: test robot of crest
+backbone:
+  length: 0.4                  # m (L)
+  cross_section:
+    type: circular             # solid, since inner_radius is 0
+    outer_radius: 1.0e-3       # m (ro)
+    inner_radius: 0.0          # m (ri)
+  material:
+    youngs_modulus: 54.0e+9    # Pa (E)
+    poisson_ratio: 0.3         # (nu); G = E / (2 (1 + nu))
+    density: 6450              # kg/m^3 (rho_bb); stored, unused by the static solver (no gravity)
+disks:
+  count: 15                    # disks at s_k = k L / count, k = 1..count (n = 15)
+  mass: 5.0e-3                 # kg; stored, unused by the static solver
+tendons:
+  - {radius: 10.0e-3, theta0: "0",      turns: 0}
+  - {radius: 10.0e-3, theta0: "pi/2",   turns: 0}
+  - {radius: 10.0e-3, theta0: "pi",     turns: 0}
+  - {radius: 10.0e-3, theta0: "3*pi/2", turns: 0}
+solver:                        # values of the ground-truth solver
+  points_per_subsegment: 25
+  fsolve: {function_tolerance: 1.0e-4, max_function_evaluations: 3500}
+  ode45: {abs_tol: 1.0e-6, rel_tol: 1.0e-3}
+gt_generation:
+  n_runs: 1
+  seed: 1
