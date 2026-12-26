@@ -71,9 +71,13 @@ If you use `crest`, please cite [1] (accepted for publication in IEEE Robotics a
 ## References
 
 [1] L. Ticozzi, S. Dash, Y. Liu, P. A. Vela, and P. Tsiotras, "Factor graph-based continuum robot state estimation with Magnus expansion priors," arXiv:2604.15619, 2026.
+
 [2] S. Lilge, T. D. Barfoot, and J. Burgner-Kahrs, "Continuum robot state estimation using Gaussian process regression on SE(3)," *Int. J. Robot. Res.*, vol. 41, no. 13-14, pp. 1099–1120, 2022, doi: 10.1177/02783649221128843.
+
 [3] S. Dash, J. Golden, and G. Krishnan, "Actuation space reduction to facilitate insightful shape matching in a novel reconfigurable tendon driven continuum manipulator," in *Proc. IEEE 9th Int. Conf. Soft Robotics (RoboSoft)*, 2026, pp. 1011–1017, doi: 10.1109/RoboSoft67810.2026.11522832.
+
 [4] F. Dellaert and GTSAM Contributors, "GTSAM 4.3.0," Zenodo, 2026, doi: 10.5281/zenodo.22866773.
+
 [5] A. T. Mathew, D. Feliu-Talegon, A. Y. Alkayas, F. Boyer, and F. Renda, "Reduced order modeling of hybrid soft-rigid robots using global, local, and state-dependent strain parameterization," *Int. J. Robot. Res.*, vol. 44, no. 1, pp. 129–154, 2025, doi: 10.1177/02783649241262333.
 
 Further references (ground-truth solver, numerical methods): [Citing and references](docs/citing.md).
